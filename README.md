@@ -6,29 +6,29 @@
 
 <p align="center">每天核实一条免费资源——免费 AI 模型 · 免费服务器 · 免费 API · 免费云算力 · 开源工具 · 低价优惠</p>
 
-![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-157+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-11-28-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
+![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-158+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-11-29-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
 
 > 每条资源都附 **免费额度 / 官方地址 / 操作步骤 / 坑点**，并带 `已核实` `免卡` `有风险` 状态标签，每日持续更新验证。
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **157** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **158** 条
 
 ## 🔥 最新精选
+- **[GAP Cloud 免费 MicroVM：真 Linux 虚拟机 1 核 1GB，不用注册不用绑卡，SSH 一条命令就开](https://www.aiworkhard.com/a/170)** [已核实 · 免卡] — GAP Cloud 的免费 MicroVM：真实 Linux 虚拟机，1 vCPU / 1 GiB 内存、8 GiB 盘，Debian 预装… · 11-28
 - **[LiveTerminal · Cyber Monday 免费 VPS 12 个月 · 4 核 8GB / 赫尔辛基 / 不限流量](https://www.aiworkhard.com/a/169)** [已注册 · 升级待确认] — LiveTerminal.ai 黑五活动：新用户注册，Lite 套餐（原价 $9.99/月）免费 12 个月。配置 4 vCPU AMD R… · 11-28
 - **[100milionseek 免费 API 再升级：1T 里程碑达成，每天 500M Token 到 12 月 3 日](https://www.aiworkhard.com/a/168)** [已核实 · 限时 500M 至 12-03] — 100milionseek（1亿寻宝）的 DeepSeek 免费 API 出了新变化：服务总量冲到 1T 里程碑，所有账号每天额度提到 50… · 11-27
 - **[Layero · 俄罗斯免费部署网站 & 全栈应用：5 项目/月 100 构建/15GB 流量 · 免卡（详细攻略）](https://www.aiworkhard.com/a/167)** [已核实 · 免卡] — Layero 俄罗斯免费部署平台：免费档 0 卢布永久、5 个项目、每月 100 次构建、流量 15GB/月、请求 30 万次/月，静态站和… · 11-27
-- **[NeoHeberg · 免费 VPS 512MB / 5GB SSD 免卡 · 纯 IPv6（看广告攒 Coin 可换独立 IPv4）](https://www.aiworkhard.com/a/166)** [已核实 · 免卡] — NeoHeberg 免费 VPS：法国巴黎机房，512MB 内存 / 5GB SSD / 25% vCPU，Debian 13，root 权… · 11-27
+- **[NeoHeberg · 免费 VPS 512MB / 5GB SSD 免卡 · 纯 IPv6（看广告攒 Coin 可换独立 IPv4）](https://www.aiworkhard.com/a/166)** [已注册 · 续期待确认] — NeoHeberg 免费 VPS：法国巴黎机房，512MB 内存 / 5GB SSD / 25% vCPU，Debian 13，root 权… · 11-28
 - **[Beacon.host · 免费部署网站 & Serverless（AI Agent 专属）：不限静态站/10GB/25 Workers/2万次 · 免卡（详细攻略）](https://www.aiworkhard.com/a/165)** [已核实 · 免卡] — 面向 AI 代理的免费托管：邮箱验证码注册（免卡）即解锁不限期、数量不限的静态站点、10GB 文件存储、25 个 Workers（每日 2 … · 11-27
 - **[Cloudflare Email Sending 进免费套餐：Workers 免搭服务器直发邮件（Beta，仅已验邮箱）＋免费发信方案对比](https://www.aiworkhard.com/a/164)** [已核实 · 免费（Beta）] — Cloudflare 于 2026-11-24 把 Email Sending（Beta）纳入 Workers 免费计划：可通过 Worke… · 11-25
 - **[开源直播数字人盘点：LiveTalking / OpenTalking / MuseTalk / Open-LLM-VTuber / Linly-Talker（免费开播）](https://www.aiworkhard.com/a/163)** [已核实 · 开源免费] — 盘点能直接拿来免费开播的开源直播数字人方案（按成熟度排序）：首选 LiveTalking（实时流式数字人，四模型+WebRTC/RTMP 推… · 11-25
 - **[ASC Computer Solutions 加拿大免费 VPS：1核512M/16GB/IPv6·每30天免费续 · 现售罄等补货](https://www.aiworkhard.com/a/162)** [已核实 · 售罄（等补货）] — 加拿大 ASC Computer Solutions（ASCS，阿尔伯塔 Onoway，自建硬件）的免费档容器：1核/512MB/16GB … · 11-25
 - **[Inferbase 免费档：每月 5000 次请求，但藏着每日上限，先看清再用](https://www.aiworkhard.com/a/150)** [已核实] — 托管推理平台，官方计费文档写明 Free 档 $0、每月含 5000 次请求。数字是真的，但免费强度被一套日限压着，实际能用的比字面少，先看… · 11-23
-- **[One AI API Key：注册送 $10 额度，全模型可用，另有免费通道](https://www.aiworkhard.com/a/149)** [已核实] — 独立小网关 oneaiapikey.com，官方文档写明：Google 账号注册，新账号一次性送 $10 额度，可抵扣站内全部模型，包括付费… · 11-23
 
 ## 📂 目录
 | 分类 | 数量 |
 |---|--|
 | [免费 AI / API](#免费-ai-api) | 47 |
 | [免费工具](#免费工具) | 23 |
-| [免费服务器](#免费服务器) | 29 |
+| [免费服务器](#免费服务器) | 30 |
 | [免费 GPU / 算力](#免费-gpu-算力) | 5 |
 | [免费聊天 / 编程](#免费聊天-编程) | 10 |
 | [免费数据库](#免费数据库) | 10 |
@@ -118,9 +118,10 @@
 
 ## 免费服务器
 
+- **[GAP Cloud 免费 MicroVM：真 Linux 虚拟机 1 核 1GB，不用注册不用绑卡，SSH 一条命令就开](https://www.aiworkhard.com/a/170)** `已核实 · 免卡` — GAP Cloud 的免费 MicroVM：真实 Linux 虚拟机，1 vCPU / 1 GiB 内存、8 GiB 盘，Debian 预装 Docker、Python、Node、… · 11-28
 - **[LiveTerminal · Cyber Monday 免费 VPS 12 个月 · 4 核 8GB / 赫尔辛基 / 不限流量](https://www.aiworkhard.com/a/169)** `已注册 · 升级待确认` — LiveTerminal.ai 黑五活动：新用户注册，Lite 套餐（原价 $9.99/月）免费 12 个月。配置 4 vCPU AMD Ryzen 9 7950X3D（共享）、8… · 11-28
 - **[Layero · 俄罗斯免费部署网站 & 全栈应用：5 项目/月 100 构建/15GB 流量 · 免卡（详细攻略）](https://www.aiworkhard.com/a/167)** `已核实 · 免卡` — Layero 俄罗斯免费部署平台：免费档 0 卢布永久、5 个项目、每月 100 次构建、流量 15GB/月、请求 30 万次/月，静态站和 Next.js/Nuxt 等全栈应用都… · 11-27
-- **[NeoHeberg · 免费 VPS 512MB / 5GB SSD 免卡 · 纯 IPv6（看广告攒 Coin 可换独立 IPv4）](https://www.aiworkhard.com/a/166)** `已核实 · 免卡` — NeoHeberg 免费 VPS：法国巴黎机房，512MB 内存 / 5GB SSD / 25% vCPU，Debian 13，root 权限；每个账号 1 台免费，不用 Coin… · 11-27
+- **[NeoHeberg · 免费 VPS 512MB / 5GB SSD 免卡 · 纯 IPv6（看广告攒 Coin 可换独立 IPv4）](https://www.aiworkhard.com/a/166)** `已注册 · 续期待确认` — NeoHeberg 免费 VPS：法国巴黎机房，512MB 内存 / 5GB SSD / 25% vCPU，Debian 13，root 权限；每个账号 1 台免费，不用 Coin… · 11-28
 - **[Beacon.host · 免费部署网站 & Serverless（AI Agent 专属）：不限静态站/10GB/25 Workers/2万次 · 免卡（详细攻略）](https://www.aiworkhard.com/a/165)** `已核实 · 免卡` — 面向 AI 代理的免费托管：邮箱验证码注册（免卡）即解锁不限期、数量不限的静态站点、10GB 文件存储、25 个 Workers（每日 2 万请求）、API/Webhook 与密码… · 11-27
 - **[ASC Computer Solutions 加拿大免费 VPS：1核512M/16GB/IPv6·每30天免费续 · 现售罄等补货](https://www.aiworkhard.com/a/162)** `已核实 · 售罄（等补货）` — 加拿大 ASC Computer Solutions（ASCS，阿尔伯塔 Onoway，自建硬件）的免费档容器：1核/512MB/16GB SSD/公网 IPv6。每 30 天一周… · 11-25
 - **[DataOnline 越南免费主机：1GB 套餐 0 元，长期免费但要续期](https://www.aiworkhard.com/a/144)** `已核实 · 需定期续期` — 越南主机商 DataOnline 的 Free Hosting 1GB：1GB NVMe 磁盘、每月 20GB 流量、2 个域名、2 个数据库，0 元，DirectAdmin 面板… · 11-23
