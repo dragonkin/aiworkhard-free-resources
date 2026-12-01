@@ -6,40 +6,43 @@
 
 <p align="center">每天核实一条免费资源——免费 AI 模型 · 免费服务器 · 免费 API · 免费云算力 · 开源工具 · 低价优惠</p>
 
-![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-158+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-11-30-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
+![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-165+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-01-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
 
 > 每条资源都附 **免费额度 / 官方地址 / 操作步骤 / 坑点**，并带 `已核实` `免卡` `有风险` 状态标签，每日持续更新验证。
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **158** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **165** 条
 
 ## 🔥 最新精选
-- **[GAP Cloud 免费 MicroVM：真 Linux 虚拟机 1 核 1GB，不用注册不用绑卡，SSH 一条命令就开](https://www.aiworkhard.com/a/159)** [已核实 · 免卡] — GAP Cloud 的免费 MicroVM：真实 Linux 虚拟机，1 vCPU / 1 GiB 内存、8 GiB 盘，Debian 预装… · 11-28
+- **[SmartHost 黑五 VPS $10.95/年 · 1核/1GB/10GB NVMe/1TB · 东京/香港/新加坡可选](https://www.aiworkhard.com/a/166)** [已核实 · $10.95/年起] — SmartHost Cyber Week 黑五款：Basic KVM NVME Annual 套餐 $10.95/年（优惠码 BF2026-… · 11-30
+- **[orkestr 免费主机：欧盟 6 区部署，0.25 核 + 512MB 内存 + 100GB 流量，支持 Docker，免绑卡](https://www.aiworkhard.com/a/165)** [已核实 · 免卡] — orkestr.eu 是罗马尼亚公司 WhiteCloud Project 做的欧盟托管平台，免费 Starter 档能部署网站和全栈应用：… · 11-30
+- **[CoArena 免费开放：两个 AI 各写一版代码，你投票挑一个开 PR；同款模型每天免费调 API](https://www.aiworkhard.com/a/164)** [已核实 · 免费开放] — CoArena 是 Coasty Systems（YC S26）做的电脑智能体竞技场，首页定位是电脑操作 AI 基准与模型榜。Code Ar… · 11-30
+- **[MotionGit 免费 .motion 视频模板：下载后交给 AI 助手，口播视频不用一帧帧剪](https://www.aiworkhard.com/a/163)** [已核实 · 模板免费] — MotionGit 是面向 AI 视频创作的开放格式与模板协作平台。一个 .motion 文件就是一条完整、可复用的视频工程：代码级动画、画… · 11-30
+- **[本周合集 · 11 月第 5 周：5 个新核实的免费/便宜资源](https://www.aiworkhard.com/a/162)** [已核实 · 本周 5 条] — 每周一期合集：把本周新核实的免费、便宜资源攒在一起，每条一句话讲清是什么、多少钱，点标题进详情页看完整额度、领取步骤和坑点。本期 5 条：2… · 11-30
+- **[CloudCone 黑五 VPS $13.89/年起 · 1核/1GB/20GB SSD/3TB · 终身同价续费](https://www.aiworkhard.com/a/161)** [已核实 · $13.89/年起] — CloudCone 黑五促销：BF-26-SSD-VPS-1 套餐 $13.89/年起，1 核 vCPU / 1GB 内存 / 20GB S… · 11-30
+- **[Kiro“送 1 万积分”别信一半：免费档每月只有 50 积分，1 万是 $200 的 Power 档](https://www.aiworkhard.com/a/160)** [已核实 · 免费档仅 50 积分] — AWS 的 Agent 式编程工具 Kiro，网上在传“送 1 万积分”。官网定价页核实：免费档 $0/月只有 50 积分，1 万积分是 $… · 11-30
+- **[GAP Cloud 免费 MicroVM：真 Linux 虚拟机 1 核 1GB，不用注册不用绑卡，SSH 一条命令就开](https://www.aiworkhard.com/a/159)** [已核实 · 免卡] — GAP Cloud 的免费 MicroVM：真实 Linux 虚拟机，1 vCPU / 1 GiB 内存、8 GiB 盘，Debian 预装… · 11-30
 - **[LiveTerminal · Cyber Monday 免费 VPS 12 个月 · 4 核 8GB / 赫尔辛基 / 不限流量](https://www.aiworkhard.com/a/158)** [已注册 · 升级待确认] — LiveTerminal.ai 黑五活动：新用户注册，Lite 套餐（原价 $9.99/月）免费 12 个月。配置 4 vCPU AMD R… · 11-28
 - **[100milionseek 免费 API 再升级：1T 里程碑达成，每天 500M Token 到 12 月 3 日](https://www.aiworkhard.com/a/157)** [已核实 · 限时 500M 至 12-03] — 100milionseek（1亿寻宝）的 DeepSeek 免费 API 出了新变化：服务总量冲到 1T 里程碑，所有账号每天额度提到 50… · 11-27
-- **[Layero · 俄罗斯免费部署网站 & 全栈应用：5 项目/月 100 构建/15GB 流量 · 免卡（详细攻略）](https://www.aiworkhard.com/a/156)** [已核实 · 免卡] — Layero 俄罗斯免费部署平台：免费档 0 卢布永久、5 个项目、每月 100 次构建、流量 15GB/月、请求 30 万次/月，静态站和… · 11-27
-- **[NeoHeberg · 免费 VPS 512MB / 5GB SSD 免卡 · 纯 IPv6（看广告攒 Coin 可换独立 IPv4）](https://www.aiworkhard.com/a/155)** [已注册 · 续期待确认] — NeoHeberg 免费 VPS：法国巴黎机房，512MB 内存 / 5GB SSD / 25% vCPU，Debian 13，root 权… · 11-28
-- **[Beacon.host · 免费部署网站 & Serverless（AI Agent 专属）：不限静态站/10GB/25 Workers/2万次 · 免卡（详细攻略）](https://www.aiworkhard.com/a/154)** [已核实 · 免卡] — 面向 AI 代理的免费托管：邮箱验证码注册（免卡）即解锁不限期、数量不限的静态站点、10GB 文件存储、25 个 Workers（每日 2 … · 11-27
-- **[Cloudflare Email Sending 进免费套餐：Workers 免搭服务器直发邮件（Beta，仅已验邮箱）＋免费发信方案对比](https://www.aiworkhard.com/a/153)** [已核实 · 免费（Beta）] — Cloudflare 于 2026-11-24 把 Email Sending（Beta）纳入 Workers 免费计划：可通过 Worke… · 11-25
-- **[开源直播数字人盘点：LiveTalking / OpenTalking / MuseTalk / Open-LLM-VTuber / Linly-Talker（免费开播）](https://www.aiworkhard.com/a/152)** [已核实 · 开源免费] — 盘点能直接拿来免费开播的开源直播数字人方案（按成熟度排序）：首选 LiveTalking（实时流式数字人，四模型+WebRTC/RTMP 推… · 11-25
-- **[ASC Computer Solutions 加拿大免费 VPS：1核512M/16GB/IPv6·每30天免费续 · 现售罄等补货](https://www.aiworkhard.com/a/151)** [已核实 · 售罄（等补货）] — 加拿大 ASC Computer Solutions（ASCS，阿尔伯塔 Onoway，自建硬件）的免费档容器：1核/512MB/16GB … · 11-25
-- **[Inferbase 免费档：每月 5000 次请求，但藏着每日上限，先看清再用](https://www.aiworkhard.com/a/150)** [已核实] — 托管推理平台，官方计费文档写明 Free 档 $0、每月含 5000 次请求。数字是真的，但免费强度被一套日限压着，实际能用的比字面少，先看… · 11-23
 
 ## 📂 目录
 | 分类 | 数量 |
 |---|--|
-| [免费 AI / API](#免费-ai-api) | 47 |
+| [免费 AI / API](#免费-ai-api) | 50 |
 | [免费工具](#免费工具) | 23 |
-| [免费服务器](#免费服务器) | 30 |
+| [免费服务器](#免费服务器) | 31 |
 | [免费 GPU / 算力](#免费-gpu-算力) | 5 |
 | [免费聊天 / 编程](#免费聊天-编程) | 10 |
 | [免费数据库](#免费数据库) | 10 |
 | [免费存储 / CDN](#免费存储-cdn) | 7 |
 | [图片 / 视频生成](#图片-视频生成) | 8 |
-| [低价优惠](#低价优惠) | 13 |
+| [低价优惠](#低价优惠) | 15 |
 | [域名 / SSL / DNS](#域名-ssl-dns) | 5 |
 
 
 ## 免费 AI / API
 
+- **[CoArena 免费开放：两个 AI 各写一版代码，你投票挑一个开 PR；同款模型每天免费调 API](https://www.aiworkhard.com/a/164)** `已核实 · 免费开放` — CoArena 是 Coasty Systems（YC S26）做的电脑智能体竞技场，首页定位是电脑操作 AI 基准与模型榜。Code Arena 今天刚向所有人开放：连上 Git… · 11-30
+- **[MotionGit 免费 .motion 视频模板：下载后交给 AI 助手，口播视频不用一帧帧剪](https://www.aiworkhard.com/a/163)** `已核实 · 模板免费` — MotionGit 是面向 AI 视频创作的开放格式与模板协作平台。一个 .motion 文件就是一条完整、可复用的视频工程：代码级动画、画面布局、时间轴、转场、音效编排、可替换内… · 11-30
+- **[Kiro“送 1 万积分”别信一半：免费档每月只有 50 积分，1 万是 $200 的 Power 档](https://www.aiworkhard.com/a/160)** `已核实 · 免费档仅 50 积分` — AWS 的 Agent 式编程工具 Kiro，网上在传“送 1 万积分”。官网定价页核实：免费档 $0/月只有 50 积分，1 万积分是 $200/月 Power 档的月额度。普通… · 11-30
 - **[100milionseek 免费 API 再升级：1T 里程碑达成，每天 500M Token 到 12 月 3 日](https://www.aiworkhard.com/a/157)** `已核实 · 限时 500M 至 12-03` — 100milionseek（1亿寻宝）的 DeepSeek 免费 API 出了新变化：服务总量冲到 1T 里程碑，所有账号每天额度提到 500M Token，持续 7 天，到 20… · 11-27
 - **[Inferbase 免费档：每月 5000 次请求，但藏着每日上限，先看清再用](https://www.aiworkhard.com/a/150)** `已核实` — 托管推理平台，官方计费文档写明 Free 档 $0、每月含 5000 次请求。数字是真的，但免费强度被一套日限压着，实际能用的比字面少，先看清口径再决定用不用。 · 11-23
 - **[One AI API Key：注册送 $10 额度，全模型可用，另有免费通道](https://www.aiworkhard.com/a/149)** `已核实` — 独立小网关 oneaiapikey.com，官方文档写明：Google 账号注册，新账号一次性送 $10 额度，可抵扣站内全部模型，包括付费款。 · 11-23
@@ -48,9 +51,9 @@
 - **[七牛云 Conatus 限时免费：实名后每天 1 亿 Token，只到 11 月 30 日](https://www.aiworkhard.com/a/146)** `已核实 · 限时至 11-30` — 七牛云 1024 程序员节活动：融合模型 Conatus（模型 ID qiniu/conatus-free）限时免费开放，聚合多个顶级模型的通用能力，支持工具调用、深度思考、图像理… · 11-23
 - **[packet.ai Token Factory 限时免费：12 月 16 日前免费调用三个模型，不限量、免绑卡](https://www.aiworkhard.com/a/145)** `已核实 · 限时免费` — packet.ai 的 Token Factory 限时活动：免费期内三个模型的输入和输出 Token 全部免费，官方没有公布总量上限，活动页也没写限速。不是送一个额度包，而是活动… · 11-23
 - **[100milionseek · DeepSeek 免费 API：每天 100M token 免卡](https://www.aiworkhard.com/a/137)** `已核实 · 免卡` — 100milionseek（1亿寻宝）是一个免费的 DeepSeek API 中转：注册后拿到 API key，就能免费调用 deepseek-v4.1-flash-free 模型… · 11-17
-- **[Numes · 五款模型免费实测可用：DeepSeek V4.1 Flash / Kimi K3.1 Pro / GLM 5.3 / Nemotron 3 Ultra · 兼容 Pi / OpenCode](https://www.aiworkhard.com/a/136)** `已实测 · 免卡` — Numes 是个模型路由/市场：同一个模型可能有多个供应商，它实时比价格、速度、可靠性，把每次请求路由到当下能交付的源；按请求付费，也可以出租自己的算力赚钱。明确兼容 OpenCo… · 11-28
+- **[Numes · 五款模型免费实测可用：DeepSeek V4.1 Flash / Kimi K3.1 Pro / GLM 5.3 / Nemotron 3 Ultra · 兼容 Pi / OpenCode](https://www.aiworkhard.com/a/136)** `已实测 · 免卡` — Numes 是个模型路由/市场：同一个模型可能有多个供应商，它实时比价格、速度、可靠性，把每次请求路由到当下能交付的源；按请求付费，也可以出租自己的算力赚钱。明确兼容 OpenCo… · 11-30
 - **[Telnyx Pretrial · 免卡 $25 AI 额度 + 1 个美国本地号码 · Inference / AI Assistants 可用](https://www.aiworkhard.com/a/135)** `已核实 · 免卡` — Telnyx Pretrial 免卡试用：不用信用卡、不用设密码，邮箱注册后魔法链接登录，$25 AI 额度自动到账，另含 1 个美国本地号码，可用于 Telnyx 整个 AI 产… · 11-17
-- **[103 个免费无审查 AI 模型：本地 Ollama 跑，不用注册](https://www.aiworkhard.com/a/134)** `已核实` — 免费目录站，收录 103 个去审查（uncensored / abliterated）的开源大模型：按你的显卡显存筛选，每个模型都给 Hugging Face 链接和 Ollama… · 11-17
+- **[103 个免费无审查 AI 模型：本地 Ollama 跑，不用注册](https://www.aiworkhard.com/a/134)** `已核实` — 免费目录站，收录 103 个去审查（uncensored / abliterated）的开源大模型：按你的显卡显存筛选，每个模型都给 Hugging Face 链接和 Ollama… · 11-30
 - **[超算互联网 · DeepSeek 每月 50000 Credits＋GLM 免费额度，需手机号实名](https://www.aiworkhard.com/a/129)** `已核实 · 免卡（需实名）` — 超算互联网（scnet.cn）Token Plan 活动套餐：DeepSeek-V4.1-Flash-1017-Event 每月 50000 Credits，NodeSeek 楼主… · 11-16
 - **[HeyGen Voice Turbo Free · 免费语音 API 到 11 月 30 日](https://www.aiworkhard.com/a/128)** `已核实 · 限时免费（到 11/30）` — HeyGen 把自家语音模型 Voice Turbo 开成免费 API：模型名 heygen-voice-1-turbo-free，每百万字符 $0，免费到 2026 年 11 月… · 11-15
 - **[Fish Audio S2.1 Pro Free · 免费语音 API 到 11 月 30 日](https://www.aiworkhard.com/a/127)** `已核实 · 限时免费（到 11/30）` — Fish Audio 把自家最强的语音模型 S2.1 Pro 开成免费 API：模型名 s2.1-pro-free，83 种语言，合理使用范围内不限量、不设硬字符上限，免费到 20… · 11-15
@@ -118,7 +121,8 @@
 
 ## 免费服务器
 
-- **[GAP Cloud 免费 MicroVM：真 Linux 虚拟机 1 核 1GB，不用注册不用绑卡，SSH 一条命令就开](https://www.aiworkhard.com/a/159)** `已核实 · 免卡` — GAP Cloud 的免费 MicroVM：真实 Linux 虚拟机，1 vCPU / 1 GiB 内存、8 GiB 盘，Debian 预装 Docker、Python、Node、… · 11-28
+- **[orkestr 免费主机：欧盟 6 区部署，0.25 核 + 512MB 内存 + 100GB 流量，支持 Docker，免绑卡](https://www.aiworkhard.com/a/165)** `已核实 · 免卡` — orkestr.eu 是罗马尼亚公司 WhiteCloud Project 做的欧盟托管平台，免费 Starter 档能部署网站和全栈应用：给 0.25 vCPU、512MB 内存… · 11-30
+- **[GAP Cloud 免费 MicroVM：真 Linux 虚拟机 1 核 1GB，不用注册不用绑卡，SSH 一条命令就开](https://www.aiworkhard.com/a/159)** `已核实 · 免卡` — GAP Cloud 的免费 MicroVM：真实 Linux 虚拟机，1 vCPU / 1 GiB 内存、8 GiB 盘，Debian 预装 Docker、Python、Node、… · 11-30
 - **[LiveTerminal · Cyber Monday 免费 VPS 12 个月 · 4 核 8GB / 赫尔辛基 / 不限流量](https://www.aiworkhard.com/a/158)** `已注册 · 升级待确认` — LiveTerminal.ai 黑五活动：新用户注册，Lite 套餐（原价 $9.99/月）免费 12 个月。配置 4 vCPU AMD Ryzen 9 7950X3D（共享）、8… · 11-28
 - **[Layero · 俄罗斯免费部署网站 & 全栈应用：5 项目/月 100 构建/15GB 流量 · 免卡（详细攻略）](https://www.aiworkhard.com/a/156)** `已核实 · 免卡` — Layero 俄罗斯免费部署平台：免费档 0 卢布永久、5 个项目、每月 100 次构建、流量 15GB/月、请求 30 万次/月，静态站和 Next.js/Nuxt 等全栈应用都… · 11-27
 - **[NeoHeberg · 免费 VPS 512MB / 5GB SSD 免卡 · 纯 IPv6（看广告攒 Coin 可换独立 IPv4）](https://www.aiworkhard.com/a/155)** `已注册 · 续期待确认` — NeoHeberg 免费 VPS：法国巴黎机房，512MB 内存 / 5GB SSD / 25% vCPU，Debian 13，root 权限；每个账号 1 台免费，不用 Coin… · 11-28
@@ -212,6 +216,8 @@
 
 ## 低价优惠
 
+- **[SmartHost 黑五 VPS $10.95/年 · 1核/1GB/10GB NVMe/1TB · 东京/香港/新加坡可选](https://www.aiworkhard.com/a/166)** `已核实 · $10.95/年起` — SmartHost Cyber Week 黑五款：Basic KVM NVME Annual 套餐 $10.95/年（优惠码 BF2026-LLRF，45.11% 循环折扣，原价 … · 11-30
+- **[CloudCone 黑五 VPS $13.89/年起 · 1核/1GB/20GB SSD/3TB · 终身同价续费](https://www.aiworkhard.com/a/161)** `已核实 · $13.89/年起` — CloudCone 黑五促销：BF-26-SSD-VPS-1 套餐 $13.89/年起，1 核 vCPU / 1GB 内存 / 20GB SSD / 3TB 流量，终身同价续费；圣… · 11-30
 - **[哈萨克斯坦 eResidency：49 美元一次拿海外银行卡，可订 Claude](https://www.aiworkhard.com/a/139)** `已核实 · 付费 $49` — 哈萨克斯坦政府推出的 eResidency 电子居民项目，通过 Freedom Bank（自由银行）官方通道全程线上办：49 美元一次付清，拿到哈萨克斯坦永久个人识别号（IIN）、… · 11-20
 - **[Mistral Pro 学生价 $5.99/月 · 要花钱](https://www.aiworkhard.com/a/113)** `已核实 · 学生优惠` — Mistral Pro 的学生价：每月 $5.99（原价 $14.99），省 $9/月，12 个月最多省 $108；最长 12 个月，之后恢复 $14.99/月；价格不含税，税另算… · 11-09
 - **[阿里云 Token Plan · Coding Plan（积分制，要花钱）](https://www.aiworkhard.com/a/109)** `在售 · 积分制` — 阿里云的 Coding Plan 订阅：按 Credits（积分）消耗，不是按调用次数。Pro 档已涨价，老 ¥200 档没了，别按旧价买。 · 11-09
