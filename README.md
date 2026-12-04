@@ -6,12 +6,13 @@
 
 <p align="center">每天核实一条免费资源——免费 AI 模型 · 免费服务器 · 免费 API · 免费云算力 · 开源工具 · 低价优惠</p>
 
-![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-165+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-04-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
+![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-166+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-04-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
 
 > 每条资源都附 **免费额度 / 官方地址 / 操作步骤 / 坑点**，并带 `已核实` `免卡` `有风险` 状态标签，每日持续更新验证。
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **165** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **166** 条
 
 ## 🔥 最新精选
+- **[switched.cloud · 免费 VPS 主机：根 SSH / 可搭节点 / Token 续期 · 巴黎 · 多人实测](https://www.aiworkhard.com/a/167)** [已核实 · 根SSH] — switched.cloud 免费 VPS（Zaleris 出品，与 plugged.host 同源）：开箱即根 SSH（Debian 13… · 12-04
 - **[SmartHost 黑五 VPS $10.95/年 · 1核/1GB/10GB NVMe/1TB · 东京/香港/新加坡可选](https://www.aiworkhard.com/a/166)** [已核实 · $10.95/年起] — SmartHost Cyber Week 黑五款：Basic KVM NVME Annual 套餐 $10.95/年（优惠码 BF2026-… · 11-30
 - **[orkestr 免费主机：欧盟 6 区部署，0.25 核 + 512MB 内存 + 100GB 流量，支持 Docker，免绑卡](https://www.aiworkhard.com/a/165)** [已核实 · 免卡] — orkestr.eu 是罗马尼亚公司 WhiteCloud Project 做的欧盟托管平台，免费 Starter 档能部署网站和全栈应用：… · 11-30
 - **[CoArena 免费开放：两个 AI 各写一版代码，你投票挑一个开 PR；同款模型每天免费调 API](https://www.aiworkhard.com/a/164)** [已核实 · 免费开放] — CoArena 是 Coasty Systems（YC S26）做的电脑智能体竞技场，首页定位是电脑操作 AI 基准与模型榜。Code Ar… · 11-30
@@ -21,14 +22,13 @@
 - **[Kiro“送 1 万积分”别信一半：免费档每月只有 50 积分，1 万是 $200 的 Power 档](https://www.aiworkhard.com/a/160)** [已核实 · 免费档仅 50 积分] — AWS 的 Agent 式编程工具 Kiro，网上在传“送 1 万积分”。官网定价页核实：免费档 $0/月只有 50 积分，1 万积分是 $… · 11-30
 - **[GAP Cloud 免费 MicroVM：真 Linux 虚拟机 1 核 1GB，不用注册不用绑卡，SSH 一条命令就开](https://www.aiworkhard.com/a/159)** [已核实 · 免卡] — GAP Cloud 的免费 MicroVM：真实 Linux 虚拟机，1 vCPU / 1 GiB 内存、8 GiB 盘，Debian 预装… · 11-30
 - **[LiveTerminal · Cyber Monday 免费 VPS 12 个月 · 4 核 8GB / 赫尔辛基 / 不限流量](https://www.aiworkhard.com/a/158)** [已注册 · 升级待确认] — LiveTerminal.ai 黑五活动：新用户注册，Lite 套餐（原价 $9.99/月）免费 12 个月。配置 4 vCPU AMD R… · 11-28
-- **[100milionseek 免费 API 再升级：1T 里程碑达成，每天 500M Token 到 12 月 3 日](https://www.aiworkhard.com/a/157)** [已核实 · 限时 500M 至 12-03] — 100milionseek（1亿寻宝）的 DeepSeek 免费 API 出了新变化：服务总量冲到 1T 里程碑，所有账号每天额度提到 50… · 11-27
 
 ## 📂 目录
 | 分类 | 数量 |
 |---|--|
 | [免费 AI / API](#免费-ai-api) | 50 |
 | [免费工具](#免费工具) | 23 |
-| [免费服务器](#免费服务器) | 31 |
+| [免费服务器](#免费服务器) | 32 |
 | [免费 GPU / 算力](#免费-gpu-算力) | 5 |
 | [免费聊天 / 编程](#免费聊天-编程) | 10 |
 | [免费数据库](#免费数据库) | 10 |
@@ -121,6 +121,7 @@
 
 ## 免费服务器
 
+- **[switched.cloud · 免费 VPS 主机：根 SSH / 可搭节点 / Token 续期 · 巴黎 · 多人实测](https://www.aiworkhard.com/a/167)** `已核实 · 根SSH` — switched.cloud 免费 VPS（Zaleris 出品，与 plugged.host 同源）：开箱即根 SSH（Debian 13/Alpine），官方明说可装任意软件（… · 12-04
 - **[orkestr 免费主机：欧盟 6 区部署，0.25 核 + 512MB 内存 + 100GB 流量，支持 Docker，免绑卡](https://www.aiworkhard.com/a/165)** `已核实 · 免卡` — orkestr.eu 是罗马尼亚公司 WhiteCloud Project 做的欧盟托管平台，免费 Starter 档能部署网站和全栈应用：给 0.25 vCPU、512MB 内存… · 11-30
 - **[GAP Cloud 免费 MicroVM：真 Linux 虚拟机 1 核 1GB，不用注册不用绑卡，SSH 一条命令就开](https://www.aiworkhard.com/a/159)** `已核实 · 免卡` — GAP Cloud 的免费 MicroVM：真实 Linux 虚拟机，1 vCPU / 1 GiB 内存、8 GiB 盘，Debian 预装 Docker、Python、Node、… · 11-30
 - **[LiveTerminal · Cyber Monday 免费 VPS 12 个月 · 4 核 8GB / 赫尔辛基 / 不限流量](https://www.aiworkhard.com/a/158)** `已注册 · 升级待确认` — LiveTerminal.ai 黑五活动：新用户注册，Lite 套餐（原价 $9.99/月）免费 12 个月。配置 4 vCPU AMD Ryzen 9 7950X3D（共享）、8… · 11-28
