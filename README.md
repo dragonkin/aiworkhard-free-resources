@@ -6,12 +6,13 @@
 
 <p align="center">每天核实一条免费资源——免费 AI 模型 · 免费服务器 · 免费 API · 免费云算力 · 开源工具 · 低价优惠</p>
 
-![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-167+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-04-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
+![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-168+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-04-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
 
 > 每条资源都附 **免费额度 / 官方地址 / 操作步骤 / 坑点**，并带 `已核实` `免卡` `有风险` 状态标签，每日持续更新验证。
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **167** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **168** 条
 
 ## 🔥 最新精选
+- **[temp.tf · 免费临时邮箱（一次性收信）：Outlook/Gmail/edu 均免注册免密码 · 必达](https://www.aiworkhard.com/a/169)** [已核实 · 免注册] — temp.tf 免费临时邮箱（一次性收信）：不用注册、不用密码，进去挑一个域名（outlook / hotmail / gmail / ed… · 12-04
 - **[VPSFree (vpsfree.io) · 免费 VPS：192MB/3GB NVMe · 免卡免KYC 根SSH · 阿姆斯特丹/法兰克福 · 看广告续期](https://www.aiworkhard.com/a/168)** [已核实 · 免卡] — vpsfree.io 的免费 NAT VPS：192MB 内存 + 3GB NVMe、阿姆斯特丹/法兰克福，全免（邮箱注册、无需绑卡/实名）… · 12-04
 - **[switched.cloud · 免费 VPS 主机：根 SSH / 可搭节点 / Token 续期 · 巴黎 · 多人实测](https://www.aiworkhard.com/a/167)** [已核实 · 根SSH] — switched.cloud 免费 VPS（Zaleris 出品，与 plugged.host 同源）：开箱即根 SSH（Debian 13… · 12-04
 - **[SmartHost 黑五 VPS $10.95/年 · 1核/1GB/10GB NVMe/1TB · 东京/香港/新加坡可选](https://www.aiworkhard.com/a/166)** [已核实 · $10.95/年起] — SmartHost Cyber Week 黑五款：Basic KVM NVME Annual 套餐 $10.95/年（优惠码 BF2026-… · 11-30
@@ -21,13 +22,12 @@
 - **[本周合集 · 11 月第 5 周：5 个新核实的免费/便宜资源](https://www.aiworkhard.com/a/162)** [已核实 · 本周 5 条] — 每周一期合集：把本周新核实的免费、便宜资源攒在一起，每条一句话讲清是什么、多少钱，点标题进详情页看完整额度、领取步骤和坑点。本期 5 条：2… · 11-30
 - **[CloudCone 黑五 VPS $13.89/年起 · 1核/1GB/20GB SSD/3TB · 终身同价续费](https://www.aiworkhard.com/a/161)** [已核实 · $13.89/年起] — CloudCone 黑五促销：BF-26-SSD-VPS-1 套餐 $13.89/年起，1 核 vCPU / 1GB 内存 / 20GB S… · 11-30
 - **[Kiro“送 1 万积分”别信一半：免费档每月只有 50 积分，1 万是 $200 的 Power 档](https://www.aiworkhard.com/a/160)** [已核实 · 免费档仅 50 积分] — AWS 的 Agent 式编程工具 Kiro，网上在传“送 1 万积分”。官网定价页核实：免费档 $0/月只有 50 积分，1 万积分是 $… · 11-30
-- **[GAP Cloud 免费 MicroVM：真 Linux 虚拟机 1 核 1GB，不用注册不用绑卡，SSH 一条命令就开](https://www.aiworkhard.com/a/159)** [已核实 · 免卡] — GAP Cloud 的免费 MicroVM：真实 Linux 虚拟机，1 vCPU / 1 GiB 内存、8 GiB 盘，Debian 预装… · 11-30
 
 ## 📂 目录
 | 分类 | 数量 |
 |---|--|
 | [免费 AI / API](#免费-ai-api) | 50 |
-| [免费工具](#免费工具) | 23 |
+| [免费工具](#免费工具) | 24 |
 | [免费服务器](#免费服务器) | 33 |
 | [免费 GPU / 算力](#免费-gpu-算力) | 5 |
 | [免费聊天 / 编程](#免费聊天-编程) | 10 |
@@ -94,6 +94,7 @@
 
 ## 免费工具
 
+- **[temp.tf · 免费临时邮箱（一次性收信）：Outlook/Gmail/edu 均免注册免密码 · 必达](https://www.aiworkhard.com/a/169)** `已核实 · 免注册` — temp.tf 免费临时邮箱（一次性收信）：不用注册、不用密码，进去挑一个域名（outlook / hotmail / gmail / edu）就生成一个临时收信地址；用它去注册、… · 12-04
 - **[Cloudflare Email Sending 进免费套餐：Workers 免搭服务器直发邮件（Beta，仅已验邮箱）＋免费发信方案对比](https://www.aiworkhard.com/a/153)** `已核实 · 免费（Beta）` — Cloudflare 于 2026-11-24 把 Email Sending（Beta）纳入 Workers 免费计划：可通过 Workers binding / REST AP… · 11-25
 - **[开源直播数字人盘点：LiveTalking / OpenTalking / MuseTalk / Open-LLM-VTuber / Linly-Talker（免费开播）](https://www.aiworkhard.com/a/152)** `已核实 · 开源免费` — 盘点能直接拿来免费开播的开源直播数字人方案（按成熟度排序）：首选 LiveTalking（实时流式数字人，四模型+WebRTC/RTMP 推流，带 24h 无人直播方案）；要长期做… · 11-25
 - **[中国电信 TeleAgent 免费云电脑：注册送一台 4 核 8G Windows 云机](https://www.aiworkhard.com/a/143)** `已核实 · 限时免费` — 中国电信星辰超级智能体 TeleAgent 的网页端正在限时免费体验：手机号注册登录，就送一台专属 Windows 云电脑（多方实测 4 核 8G），在网页对话框里给 AI 派活，… · 11-23
