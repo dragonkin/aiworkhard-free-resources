@@ -6,12 +6,13 @@
 
 <p align="center">每天核实一条免费资源——免费 AI 模型 · 免费服务器 · 免费 API · 免费云算力 · 开源工具 · 低价优惠</p>
 
-![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-168+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-04-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
+![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-169+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-04-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
 
 > 每条资源都附 **免费额度 / 官方地址 / 操作步骤 / 坑点**，并带 `已核实` `免卡` `有风险` 状态标签，每日持续更新验证。
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **168** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **169** 条
 
 ## 🔥 最新精选
+- **[Free Pi · 免费 AI 编码 CLI：DeepSeek V4.1 Flash 限时免费无限（1.05M 上下文）· 免卡 GitHub 登录](https://www.aiworkhard.com/a/170)** [已核实 · 限时免费无限] — freepi.ai 的免费 AI 编码 CLI（free-pi）：终端里直连用 DeepSeek V4.1 Flash，限时「免费无限」带推… · 12-04
 - **[temp.tf · 免费临时邮箱（一次性收信）：Outlook/Gmail/edu 均免注册免密码 · 必达](https://www.aiworkhard.com/a/169)** [已核实 · 免注册] — temp.tf 免费临时邮箱（一次性收信）：不用注册、不用密码，进去挑一个域名（outlook / hotmail / gmail / ed… · 12-04
 - **[VPSFree (vpsfree.io) · 免费 VPS：192MB/3GB NVMe · 免卡免KYC 根SSH · 阿姆斯特丹/法兰克福 · 看广告续期](https://www.aiworkhard.com/a/168)** [已核实 · 免卡] — vpsfree.io 的免费 NAT VPS：192MB 内存 + 3GB NVMe、阿姆斯特丹/法兰克福，全免（邮箱注册、无需绑卡/实名）… · 12-04
 - **[switched.cloud · 免费 VPS 主机：根 SSH / 可搭节点 / Token 续期 · 巴黎 · 多人实测](https://www.aiworkhard.com/a/167)** [已核实 · 根SSH] — switched.cloud 免费 VPS（Zaleris 出品，与 plugged.host 同源）：开箱即根 SSH（Debian 13… · 12-04
@@ -21,12 +22,11 @@
 - **[MotionGit 免费 .motion 视频模板：下载后交给 AI 助手，口播视频不用一帧帧剪](https://www.aiworkhard.com/a/163)** [已核实 · 模板免费] — MotionGit 是面向 AI 视频创作的开放格式与模板协作平台。一个 .motion 文件就是一条完整、可复用的视频工程：代码级动画、画… · 11-30
 - **[本周合集 · 11 月第 5 周：5 个新核实的免费/便宜资源](https://www.aiworkhard.com/a/162)** [已核实 · 本周 5 条] — 每周一期合集：把本周新核实的免费、便宜资源攒在一起，每条一句话讲清是什么、多少钱，点标题进详情页看完整额度、领取步骤和坑点。本期 5 条：2… · 11-30
 - **[CloudCone 黑五 VPS $13.89/年起 · 1核/1GB/20GB SSD/3TB · 终身同价续费](https://www.aiworkhard.com/a/161)** [已核实 · $13.89/年起] — CloudCone 黑五促销：BF-26-SSD-VPS-1 套餐 $13.89/年起，1 核 vCPU / 1GB 内存 / 20GB S… · 11-30
-- **[Kiro“送 1 万积分”别信一半：免费档每月只有 50 积分，1 万是 $200 的 Power 档](https://www.aiworkhard.com/a/160)** [已核实 · 免费档仅 50 积分] — AWS 的 Agent 式编程工具 Kiro，网上在传“送 1 万积分”。官网定价页核实：免费档 $0/月只有 50 积分，1 万积分是 $… · 11-30
 
 ## 📂 目录
 | 分类 | 数量 |
 |---|--|
-| [免费 AI / API](#免费-ai-api) | 50 |
+| [免费 AI / API](#免费-ai-api) | 51 |
 | [免费工具](#免费工具) | 24 |
 | [免费服务器](#免费服务器) | 33 |
 | [免费 GPU / 算力](#免费-gpu-算力) | 5 |
@@ -40,6 +40,7 @@
 
 ## 免费 AI / API
 
+- **[Free Pi · 免费 AI 编码 CLI：DeepSeek V4.1 Flash 限时免费无限（1.05M 上下文）· 免卡 GitHub 登录](https://www.aiworkhard.com/a/170)** `已核实 · 限时免费无限` — freepi.ai 的免费 AI 编码 CLI（free-pi）：终端里直连用 DeepSeek V4.1 Flash，限时「免费无限」带推理、工具调用、1.05M 上下文；npx… · 12-04
 - **[CoArena 免费开放：两个 AI 各写一版代码，你投票挑一个开 PR；同款模型每天免费调 API](https://www.aiworkhard.com/a/164)** `已核实 · 免费开放` — CoArena 是 Coasty Systems（YC S26）做的电脑智能体竞技场，首页定位是电脑操作 AI 基准与模型榜。Code Arena 今天刚向所有人开放：连上 Git… · 11-30
 - **[MotionGit 免费 .motion 视频模板：下载后交给 AI 助手，口播视频不用一帧帧剪](https://www.aiworkhard.com/a/163)** `已核实 · 模板免费` — MotionGit 是面向 AI 视频创作的开放格式与模板协作平台。一个 .motion 文件就是一条完整、可复用的视频工程：代码级动画、画面布局、时间轴、转场、音效编排、可替换内… · 11-30
 - **[Kiro“送 1 万积分”别信一半：免费档每月只有 50 积分，1 万是 $200 的 Power 档](https://www.aiworkhard.com/a/160)** `已核实 · 免费档仅 50 积分` — AWS 的 Agent 式编程工具 Kiro，网上在传“送 1 万积分”。官网定价页核实：免费档 $0/月只有 50 积分，1 万积分是 $200/月 Power 档的月额度。普通… · 11-30
