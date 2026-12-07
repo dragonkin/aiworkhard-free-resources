@@ -6,12 +6,14 @@
 
 <p align="center">每天核实一条免费资源——免费 AI 模型 · 免费服务器 · 免费 API · 免费云算力 · 开源工具 · 低价优惠</p>
 
-![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-170+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-06-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
+![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-172+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-07-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
 
 > 每条资源都附 **免费额度 / 官方地址 / 操作步骤 / 坑点**，并带 `已核实` `免卡` `有风险` 状态标签，每日持续更新验证。
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **170** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **172** 条
 
 ## 🔥 最新精选
+- **[Editkin · 免费自动剪辑：连 Claude Code / Codex 说句话就剪好片，永久商用免卡](https://www.aiworkhard.com/a/173)** [已核实 · 免卡] — Editkin 是本地视频剪辑器（时间线可编辑）：装好后点“让 AI 帮我剪片”，连上你自己的 Claude Code 或 Codex，直接… · 12-06
+- **[Donut Browser · 免费开源指纹浏览器：无限环境、每号独立代理指纹，不用注册](https://www.aiworkhard.com/a/172)** [已核实 · 免卡] — Donut Browser 是开源指纹浏览器（应用层 AGPL-3.0，GitHub 4,768 星）：无限建浏览器环境，每个环境独立指纹、… · 12-06
 - **[创始人免费云/AI 额度盘点：免投资人档 Top 榜（$532K 里能真拿的）· 官网已核实](https://www.aiworkhard.com/a/171)** [已核实 · 免投资人档精选] — founderperks（founderperks.pages.dev）聚合的「创始人免费云/AI/开发额度」精选——从约 $532K 里挑… · 12-05
 - **[Free Pi · 免费 AI 编码 CLI：DeepSeek V4.1 Flash 限时免费无限（1.05M 上下文）· 免卡 GitHub 登录](https://www.aiworkhard.com/a/170)** [已核实 · 限时免费无限] — freepi.ai 的免费 AI 编码 CLI（free-pi）：终端里直连用 DeepSeek V4.1 Flash，限时「免费无限」带推… · 12-04
 - **[temp.tf · 免费临时邮箱（一次性收信）：Outlook/Gmail/edu 均免注册免密码 · 必达](https://www.aiworkhard.com/a/169)** [已核实 · 免注册] — temp.tf 免费临时邮箱（一次性收信）：不用注册、不用密码，进去挑一个域名（outlook / hotmail / gmail / ed… · 12-04
@@ -20,14 +22,12 @@
 - **[SmartHost 黑五 VPS $10.95/年 · 1核/1GB/10GB NVMe/1TB · 东京/香港/新加坡可选](https://www.aiworkhard.com/a/166)** [已核实 · $10.95/年起] — SmartHost Cyber Week 黑五款：Basic KVM NVME Annual 套餐 $10.95/年（优惠码 BF2026-… · 11-30
 - **[orkestr 免费主机：欧盟 6 区部署，0.25 核 + 512MB 内存 + 100GB 流量，支持 Docker，免绑卡](https://www.aiworkhard.com/a/165)** [已核实 · 免卡] — orkestr.eu 是罗马尼亚公司 WhiteCloud Project 做的欧盟托管平台，免费 Starter 档能部署网站和全栈应用：… · 11-30
 - **[CoArena 免费开放：两个 AI 各写一版代码，你投票挑一个开 PR；同款模型每天免费调 API](https://www.aiworkhard.com/a/164)** [已核实 · 免费开放] — CoArena 是 Coasty Systems（YC S26）做的电脑智能体竞技场，首页定位是电脑操作 AI 基准与模型榜。Code Ar… · 11-30
-- **[MotionGit 免费 .motion 视频模板：下载后交给 AI 助手，口播视频不用一帧帧剪](https://www.aiworkhard.com/a/163)** [已核实 · 模板免费] — MotionGit 是面向 AI 视频创作的开放格式与模板协作平台。一个 .motion 文件就是一条完整、可复用的视频工程：代码级动画、画… · 11-30
-- **[本周合集 · 11 月第 5 周：5 个新核实的免费/便宜资源](https://www.aiworkhard.com/a/162)** [已核实 · 本周 5 条] — 每周一期合集：把本周新核实的免费、便宜资源攒在一起，每条一句话讲清是什么、多少钱，点标题进详情页看完整额度、领取步骤和坑点。本期 5 条：2… · 11-30
 
 ## 📂 目录
 | 分类 | 数量 |
 |---|--|
 | [免费 AI / API](#免费-ai-api) | 51 |
-| [免费工具](#免费工具) | 24 |
+| [免费工具](#免费工具) | 26 |
 | [免费服务器](#免费服务器) | 33 |
 | [免费 GPU / 算力](#免费-gpu-算力) | 5 |
 | [免费聊天 / 编程](#免费聊天-编程) | 10 |
@@ -95,6 +95,8 @@
 
 ## 免费工具
 
+- **[Editkin · 免费自动剪辑：连 Claude Code / Codex 说句话就剪好片，永久商用免卡](https://www.aiworkhard.com/a/173)** `已核实 · 免卡` — Editkin 是本地视频剪辑器（时间线可编辑）：装好后点“让 AI 帮我剪片”，连上你自己的 Claude Code 或 Codex，直接说想剪什么，AI 就通过本地 MCP 工… · 12-06
+- **[Donut Browser · 免费开源指纹浏览器：无限环境、每号独立代理指纹，不用注册](https://www.aiworkhard.com/a/172)** `已核实 · 免卡` — Donut Browser 是开源指纹浏览器（应用层 AGPL-3.0，GitHub 4,768 星）：无限建浏览器环境，每个环境独立指纹、Cookie、代理，互不干扰。支持 Wi… · 12-06
 - **[temp.tf · 免费临时邮箱（一次性收信）：Outlook/Gmail/edu 均免注册免密码 · 必达](https://www.aiworkhard.com/a/169)** `已核实 · 免注册` — temp.tf 免费临时邮箱（一次性收信）：不用注册、不用密码，进去挑一个域名（outlook / hotmail / gmail / edu）就生成一个临时收信地址；用它去注册、… · 12-04
 - **[Cloudflare Email Sending 进免费套餐：Workers 免搭服务器直发邮件（Beta，仅已验邮箱）＋免费发信方案对比](https://www.aiworkhard.com/a/153)** `已核实 · 免费（Beta）` — Cloudflare 于 2026-11-24 把 Email Sending（Beta）纳入 Workers 免费计划：可通过 Workers binding / REST AP… · 11-25
 - **[开源直播数字人盘点：LiveTalking / OpenTalking / MuseTalk / Open-LLM-VTuber / Linly-Talker（免费开播）](https://www.aiworkhard.com/a/152)** `已核实 · 开源免费` — 盘点能直接拿来免费开播的开源直播数字人方案（按成熟度排序）：首选 LiveTalking（实时流式数字人，四模型+WebRTC/RTMP 推流，带 24h 无人直播方案）；要长期做… · 11-25
