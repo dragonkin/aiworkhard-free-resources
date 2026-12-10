@@ -15,7 +15,7 @@
 - **[免费域名邮箱全套跑通：Cloudflare 收信 + 开源 cloud-mail + Resend 发信，每天免费发 100 封](https://www.aiworkhard.com/a/175)** [已核实 · 免费] — 只花一个域名的钱，就能有一套完整邮箱：Cloudflare Email Routing 负责收信（免费、不限量），开源 cloud-mail… · 12-08
 - **[GigaChat 4 × Ergo × Qwen4 对比：708B 免费托管、1.1T 代码巨兽、35B 端侧新王](https://www.aiworkhard.com/a/174)** [已核实 · 仅 1 家免费] — 2026 年 11 月 26 日到 12 月 4 日，九天里连发三个万亿级开源权重模型：Sber 的 GigaChat 4（708B）、Am… · 12-07
 - **[Editkin · 免费自动剪辑：连 Claude Code / Codex 说句话就剪好片，永久商用免卡](https://www.aiworkhard.com/a/173)** [已核实 · 免卡] — Editkin 是本地视频剪辑器（时间线可编辑）：装好后点“让 AI 帮我剪片”，连上你自己的 Claude Code 或 Codex，直接… · 12-07
-- **[Donut Browser · 免费开源指纹浏览器：无限环境、每号独立代理指纹，不用注册](https://www.aiworkhard.com/a/172)** [已核实 · 免卡] — Donut Browser 是开源指纹浏览器（应用层 AGPL-3.0，GitHub 4,768 星）：无限建浏览器环境，每个环境独立指纹、… · 12-07
+- **[「Northwest 领永久免费 .com」实测：真实是绑定付费服务的免费域名+WHOIS，永久免费.com不实](https://www.aiworkhard.com/a/172)** [已核实 · 揭示真实话术] — 核实一条流传的「在 Northwest 领永久免费 .com」说法：官网真实内容=免费 WHOIS 隐私 + 一套「FREE IDENTIT… · 12-10
 - **[创始人免费云/AI 额度盘点：免投资人档 Top 榜（$532K 里能真拿的）· 官网已核实](https://www.aiworkhard.com/a/171)** [已核实 · 免投资人档精选] — founderperks（founderperks.pages.dev）聚合的「创始人免费云/AI/开发额度」精选——从约 $532K 里挑… · 12-05
 - **[Free Pi · 免费 AI 编码 CLI：DeepSeek V4.1 Flash 限时免费无限（1.05M 上下文）· 免卡 GitHub 登录](https://www.aiworkhard.com/a/170)** [已核实 · 限时免费无限] — freepi.ai 的免费 AI 编码 CLI（free-pi）：终端里直连用 DeepSeek V4.1 Flash，限时「免费无限」带推… · 12-07
 - **[temp.tf · 免费临时邮箱（一次性收信）：Outlook/Gmail/edu 均免注册免密码 · 必达](https://www.aiworkhard.com/a/169)** [已核实 · 免注册] — temp.tf 免费临时邮箱（一次性收信）：不用注册、不用密码，进去挑一个域名（outlook / hotmail / gmail / ed… · 12-07
@@ -27,7 +27,7 @@
 | 分类 | 数量 |
 |---|--|
 | [免费 AI / API](#免费-ai-api) | 52 |
-| [免费工具](#免费工具) | 26 |
+| [免费工具](#免费工具) | 25 |
 | [免费服务器](#免费服务器) | 33 |
 | [免费 GPU / 算力](#免费-gpu-算力) | 5 |
 | [免费聊天 / 编程](#免费聊天-编程) | 10 |
@@ -35,7 +35,7 @@
 | [免费存储 / CDN](#免费存储-cdn) | 7 |
 | [图片 / 视频生成](#图片-视频生成) | 8 |
 | [低价优惠](#低价优惠) | 15 |
-| [域名 / SSL / DNS](#域名-ssl-dns) | 6 |
+| [域名 / SSL / DNS](#域名-ssl-dns) | 7 |
 
 
 ## 免费 AI / API
@@ -97,7 +97,6 @@
 ## 免费工具
 
 - **[Editkin · 免费自动剪辑：连 Claude Code / Codex 说句话就剪好片，永久商用免卡](https://www.aiworkhard.com/a/173)** `已核实 · 免卡` — Editkin 是本地视频剪辑器（时间线可编辑）：装好后点“让 AI 帮我剪片”，连上你自己的 Claude Code 或 Codex，直接说想剪什么，AI 就通过本地 MCP 工… · 12-07
-- **[Donut Browser · 免费开源指纹浏览器：无限环境、每号独立代理指纹，不用注册](https://www.aiworkhard.com/a/172)** `已核实 · 免卡` — Donut Browser 是开源指纹浏览器（应用层 AGPL-3.0，GitHub 4,768 星）：无限建浏览器环境，每个环境独立指纹、Cookie、代理，互不干扰。支持 Wi… · 12-07
 - **[temp.tf · 免费临时邮箱（一次性收信）：Outlook/Gmail/edu 均免注册免密码 · 必达](https://www.aiworkhard.com/a/169)** `已核实 · 免注册` — temp.tf 免费临时邮箱（一次性收信）：不用注册、不用密码，进去挑一个域名（outlook / hotmail / gmail / edu）就生成一个临时收信地址；用它去注册、… · 12-07
 - **[Cloudflare Email Sending 进免费套餐：Workers 免搭服务器直发邮件（Beta，仅已验邮箱）＋免费发信方案对比](https://www.aiworkhard.com/a/153)** `已核实 · 免费（Beta）` — Cloudflare 于 2026-11-24 把 Email Sending（Beta）纳入 Workers 免费计划：可通过 Workers binding / REST AP… · 11-25
 - **[开源直播数字人盘点：LiveTalking / OpenTalking / MuseTalk / Open-LLM-VTuber / Linly-Talker（免费开播）](https://www.aiworkhard.com/a/152)** `已核实 · 开源免费` — 盘点能直接拿来免费开播的开源直播数字人方案（按成熟度排序）：首选 LiveTalking（实时流式数字人，四模型+WebRTC/RTMP 推流，带 24h 无人直播方案）；要长期做… · 11-25
@@ -243,6 +242,7 @@
 ## 域名 / SSL / DNS
 
 - **[免费域名邮箱全套跑通：Cloudflare 收信 + 开源 cloud-mail + Resend 发信，每天免费发 100 封](https://www.aiworkhard.com/a/175)** `已核实 · 免费` — 只花一个域名的钱，就能有一套完整邮箱：Cloudflare Email Routing 负责收信（免费、不限量），开源 cloud-mail（MIT，GitHub 1.6 万星）跑… · 12-08
+- **[「Northwest 领永久免费 .com」实测：真实是绑定付费服务的免费域名+WHOIS，永久免费.com不实](https://www.aiworkhard.com/a/172)** `已核实 · 揭示真实话术` — 核实一条流传的「在 Northwest 领永久免费 .com」说法：官网真实内容=免费 WHOIS 隐私 + 一套「FREE IDENTITY SERVICES（免费域名/网站/电… · 12-10
 - **[EU.org · 免费二级域名](https://www.aiworkhard.com/a/83)** `已核实 · 免卡` — 老牌免费二级域名 yourname.eu.org，永久免费、无需续期，注册后人工审核，通过后自己配 DNS。 · 11-09
 - **[is-a.dev · 免费子域名](https://www.aiworkhard.com/a/82)** `已核实 · 免卡` — 给开发者项目的免费子域名 yourname.is-a.dev：到 GitHub 仓库提 PR，人工审核合并后几分钟生效。 · 11-09
 - **[Cloudflare 免费 DNS + SSL](https://www.aiworkhard.com/a/81)** `已核实 · 免卡` — 把域名 DNS 托管到 Cloudflare 免费档：自带通用 SSL、CDN 和无限量 DDoS 防护，个人站够用。 · 11-23
