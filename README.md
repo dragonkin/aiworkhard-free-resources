@@ -6,12 +6,13 @@
 
 <p align="center">每天核实一条免费资源——免费 AI 模型 · 免费服务器 · 免费 API · 免费云算力 · 开源工具 · 低价优惠</p>
 
-![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-173+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-08-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
+![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-174+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-10-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
 
 > 每条资源都附 **免费额度 / 官方地址 / 操作步骤 / 坑点**，并带 `已核实` `免卡` `有风险` 状态标签，每日持续更新验证。
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **173** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **174** 条
 
 ## 🔥 最新精选
+- **[免费域名邮箱全套跑通：Cloudflare 收信 + 开源 cloud-mail + Resend 发信，每天免费发 100 封](https://www.aiworkhard.com/a/175)** [已核实 · 免费] — 只花一个域名的钱，就能有一套完整邮箱：Cloudflare Email Routing 负责收信（免费、不限量），开源 cloud-mail… · 12-08
 - **[GigaChat 4 × Ergo × Qwen4 对比：708B 免费托管、1.1T 代码巨兽、35B 端侧新王](https://www.aiworkhard.com/a/174)** [已核实 · 仅 1 家免费] — 2026 年 11 月 26 日到 12 月 4 日，九天里连发三个万亿级开源权重模型：Sber 的 GigaChat 4（708B）、Am… · 12-07
 - **[Editkin · 免费自动剪辑：连 Claude Code / Codex 说句话就剪好片，永久商用免卡](https://www.aiworkhard.com/a/173)** [已核实 · 免卡] — Editkin 是本地视频剪辑器（时间线可编辑）：装好后点“让 AI 帮我剪片”，连上你自己的 Claude Code 或 Codex，直接… · 12-07
 - **[Donut Browser · 免费开源指纹浏览器：无限环境、每号独立代理指纹，不用注册](https://www.aiworkhard.com/a/172)** [已核实 · 免卡] — Donut Browser 是开源指纹浏览器（应用层 AGPL-3.0，GitHub 4,768 星）：无限建浏览器环境，每个环境独立指纹、… · 12-07
@@ -21,7 +22,6 @@
 - **[VPSFree (vpsfree.io) · 免费 VPS：192MB/3GB NVMe · 免卡免KYC 根SSH · 阿姆斯特丹/法兰克福 · 看广告续期](https://www.aiworkhard.com/a/168)** [已核实 · 免卡] — vpsfree.io 的免费 NAT VPS：192MB 内存 + 3GB NVMe、阿姆斯特丹/法兰克福，全免（邮箱注册、无需绑卡/实名）… · 12-07
 - **[switched.cloud · 免费 VPS 主机：根 SSH / 可搭节点 / Token 续期 · 巴黎 · 多人实测](https://www.aiworkhard.com/a/167)** [已核实 · 根SSH] — switched.cloud 免费 VPS（Zaleris 出品，与 plugged.host 同源）：开箱即根 SSH（Debian 13… · 12-07
 - **[SmartHost 黑五 VPS $10.95/年 · 1核/1GB/10GB NVMe/1TB · 东京/香港/新加坡可选](https://www.aiworkhard.com/a/166)** [已核实 · $10.95/年起] — SmartHost Cyber Week 黑五款：Basic KVM NVME Annual 套餐 $10.95/年（优惠码 BF2026-… · 11-30
-- **[orkestr 免费主机：欧盟 6 区部署，0.25 核 + 512MB 内存 + 100GB 流量，支持 Docker，免绑卡](https://www.aiworkhard.com/a/165)** [已核实 · 免卡] — orkestr.eu 是罗马尼亚公司 WhiteCloud Project 做的欧盟托管平台，免费 Starter 档能部署网站和全栈应用：… · 11-30
 
 ## 📂 目录
 | 分类 | 数量 |
@@ -35,7 +35,7 @@
 | [免费存储 / CDN](#免费存储-cdn) | 7 |
 | [图片 / 视频生成](#图片-视频生成) | 8 |
 | [低价优惠](#低价优惠) | 15 |
-| [域名 / SSL / DNS](#域名-ssl-dns) | 5 |
+| [域名 / SSL / DNS](#域名-ssl-dns) | 6 |
 
 
 ## 免费 AI / API
@@ -242,6 +242,7 @@
 
 ## 域名 / SSL / DNS
 
+- **[免费域名邮箱全套跑通：Cloudflare 收信 + 开源 cloud-mail + Resend 发信，每天免费发 100 封](https://www.aiworkhard.com/a/175)** `已核实 · 免费` — 只花一个域名的钱，就能有一套完整邮箱：Cloudflare Email Routing 负责收信（免费、不限量），开源 cloud-mail（MIT，GitHub 1.6 万星）跑… · 12-08
 - **[EU.org · 免费二级域名](https://www.aiworkhard.com/a/83)** `已核实 · 免卡` — 老牌免费二级域名 yourname.eu.org，永久免费、无需续期，注册后人工审核，通过后自己配 DNS。 · 11-09
 - **[is-a.dev · 免费子域名](https://www.aiworkhard.com/a/82)** `已核实 · 免卡` — 给开发者项目的免费子域名 yourname.is-a.dev：到 GitHub 仓库提 PR，人工审核合并后几分钟生效。 · 11-09
 - **[Cloudflare 免费 DNS + SSL](https://www.aiworkhard.com/a/81)** `已核实 · 免卡` — 把域名 DNS 托管到 Cloudflare 免费档：自带通用 SSL、CDN 和无限量 DDoS 防护，个人站够用。 · 11-23
