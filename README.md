@@ -6,12 +6,13 @@
 
 <p align="center">每天核实一条免费资源——免费 AI 模型 · 免费服务器 · 免费 API · 免费云算力 · 开源工具 · 低价优惠</p>
 
-![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-176+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-12-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
+![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-177+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-13-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
 
 > 每条资源都附 **免费额度 / 官方地址 / 操作步骤 / 坑点**，并带 `已核实` `免卡` `有风险` 状态标签，每日持续更新验证。
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **176** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **177** 条
 
 ## 🔥 最新精选
+- **[Monid · AI agent 工具路由器：Reddit/TikTok/YouTube 每天 200 次免费，$1 额度免卡，4,500+ 工具一个 key](https://www.aiworkhard.com/a/178)** [已核实 · 免卡] — Monid 是 AI agent 的工具路由器：OpenRouter 路由模型，Monid 路由工具调用。一个 key、一个余额，调 4,5… · 12-12
 - **[Meta Muse Ember 1.1 限时免费：100 万上下文，免费到 12 月 15 日，坑点先看清](https://www.aiworkhard.com/a/177)** [已核实 · 限时免费] — Meta 在 2026 年 12 月 8 日发布了 Muse 家族里最小、最便宜的模型 Muse Ember 1.1，并宣布限时免费：12 … · 12-11
 - **[免费刚需系列 Vol.9｜免费网盘和大文件传输：2TB 存文件，单次 50GB 发给别人](https://www.aiworkhard.com/a/176)** [已核实 · 免卡] — 先说一句最容易搞混的：网盘是「存」，传输是「发」。存，是文件长期放在云端，随时回来拿；发，是生成一个链接，对方在几天内下完，过期自动删。很多… · 12-10
 - **[免费域名邮箱全套跑通：Cloudflare 收信 + 开源 cloud-mail + Resend 发信，每天免费发 100 封](https://www.aiworkhard.com/a/175)** [已核实 · 免费] — 只花一个域名的钱，就能有一套完整邮箱：Cloudflare Email Routing 负责收信（免费、不限量），开源 cloud-mail… · 12-08
@@ -21,13 +22,12 @@
 - **[创始人免费云/AI 额度盘点：免投资人档 Top 榜（$532K 里能真拿的）· 官网已核实](https://www.aiworkhard.com/a/171)** [已核实 · 免投资人档精选] — founderperks（founderperks.pages.dev）聚合的「创始人免费云/AI/开发额度」精选——从约 $532K 里挑… · 12-05
 - **[Free Pi · 免费 AI 编码 CLI：DeepSeek V4.1 Flash 限时免费无限（1.05M 上下文）· 免卡 GitHub 登录](https://www.aiworkhard.com/a/170)** [已核实 · 限时免费无限] — freepi.ai 的免费 AI 编码 CLI（free-pi）：终端里直连用 DeepSeek V4.1 Flash，限时「免费无限」带推… · 12-07
 - **[temp.tf · 免费临时邮箱（一次性收信）：Outlook/Gmail/edu 均免注册免密码 · 必达](https://www.aiworkhard.com/a/169)** [已核实 · 免注册] — temp.tf 免费临时邮箱（一次性收信）：不用注册、不用密码，进去挑一个域名（outlook / hotmail / gmail / ed… · 12-07
-- **[VPSFree (vpsfree.io) · 免费 VPS：192MB/3GB NVMe · 免卡免KYC 根SSH · 阿姆斯特丹/法兰克福 · 看广告续期](https://www.aiworkhard.com/a/168)** [已核实 · 免卡] — vpsfree.io 的免费 NAT VPS：192MB 内存 + 3GB NVMe、阿姆斯特丹/法兰克福，全免（邮箱注册、无需绑卡/实名）… · 12-07
 
 ## 📂 目录
 | 分类 | 数量 |
 |---|--|
 | [免费 AI / API](#免费-ai-api) | 53 |
-| [免费工具](#免费工具) | 25 |
+| [免费工具](#免费工具) | 26 |
 | [免费服务器](#免费服务器) | 33 |
 | [免费 GPU / 算力](#免费-gpu-算力) | 5 |
 | [免费聊天 / 编程](#免费聊天-编程) | 10 |
@@ -97,6 +97,7 @@
 
 ## 免费工具
 
+- **[Monid · AI agent 工具路由器：Reddit/TikTok/YouTube 每天 200 次免费，$1 额度免卡，4,500+ 工具一个 key](https://www.aiworkhard.com/a/178)** `已核实 · 免卡` — Monid 是 AI agent 的工具路由器：OpenRouter 路由模型，Monid 路由工具调用。一个 key、一个余额，调 4,500+ 个工具（112 家供应商，目录页… · 12-12
 - **[Editkin · 免费自动剪辑：连 Claude Code / Codex 说句话就剪好片，永久商用免卡](https://www.aiworkhard.com/a/173)** `已核实 · 免卡` — Editkin 是本地视频剪辑器（时间线可编辑）：装好后点“让 AI 帮我剪片”，连上你自己的 Claude Code 或 Codex，直接说想剪什么，AI 就通过本地 MCP 工… · 12-07
 - **[temp.tf · 免费临时邮箱（一次性收信）：Outlook/Gmail/edu 均免注册免密码 · 必达](https://www.aiworkhard.com/a/169)** `已核实 · 免注册` — temp.tf 免费临时邮箱（一次性收信）：不用注册、不用密码，进去挑一个域名（outlook / hotmail / gmail / edu）就生成一个临时收信地址；用它去注册、… · 12-07
 - **[Cloudflare Email Sending 进免费套餐：Workers 免搭服务器直发邮件（Beta，仅已验邮箱）＋免费发信方案对比](https://www.aiworkhard.com/a/153)** `已核实 · 免费（Beta）` — Cloudflare 于 2026-11-24 把 Email Sending（Beta）纳入 Workers 免费计划：可通过 Workers binding / REST AP… · 11-25
