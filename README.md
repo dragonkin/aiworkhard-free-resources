@@ -6,12 +6,15 @@
 
 <p align="center">每天核实一条免费资源——免费 AI 模型 · 免费服务器 · 免费 API · 免费云算力 · 开源工具 · 低价优惠</p>
 
-![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-177+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-13-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
+![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-180+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-14-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
 
 > 每条资源都附 **免费额度 / 官方地址 / 操作步骤 / 坑点**，并带 `已核实` `免卡` `有风险` 状态标签，每日持续更新验证。
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **177** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **180** 条
 
 ## 🔥 最新精选
+- **[NuboBot · 免费 AI 云电脑：免卡 Starter 档自备 Key 就能跑，地区限制先看清](https://www.aiworkhard.com/a/181)** [已核实 · 免卡] — Siteglade 的 NuboBot 给每个机器人配一台云端电脑，带浏览器和文件系统，你关机它也能继续跑定时任务、查资料、整理文件、写代码… · 12-13
+- **[DevEco Code · 华为终端 AI 编程免费送模型：DeepSeek V4.1 Flash + GLM-5.3，登录华为账号直接用](https://www.aiworkhard.com/a/180)** [已核实 · 免卡] — DevEco Code 是华为基于 OpenCode 做的终端 AI 编程 agent，面向鸿蒙开发，通用写代码也能用：读工程、改代码、跑构… · 12-13
+- **[Simafri · 免费 VPS 无到期日：0.5 核 512MB root 全给，代价是自有域名+排队+首页挂链接](https://www.aiworkhard.com/a/179)** [已核实 · 免卡] — Simafri 免费 VPS 是欧洲机房的一台 Linux 服务器：0.5 vCPU、512MB 内存 + 1GB swap、5GB NVM… · 12-13
 - **[Monid · AI agent 工具路由器：Reddit/TikTok/YouTube 每天 200 次免费，$1 额度免卡，4,500+ 工具一个 key](https://www.aiworkhard.com/a/178)** [已核实 · 免卡] — Monid 是 AI agent 的工具路由器：OpenRouter 路由模型，Monid 路由工具调用。一个 key、一个余额，调 4,5… · 12-12
 - **[Meta Muse Ember 1.1 限时免费：100 万上下文，免费到 12 月 15 日，坑点先看清](https://www.aiworkhard.com/a/177)** [已核实 · 限时免费] — Meta 在 2026 年 12 月 8 日发布了 Muse 家族里最小、最便宜的模型 Muse Ember 1.1，并宣布限时免费：12 … · 12-11
 - **[免费刚需系列 Vol.9｜免费网盘和大文件传输：2TB 存文件，单次 50GB 发给别人](https://www.aiworkhard.com/a/176)** [已核实 · 免卡] — 先说一句最容易搞混的：网盘是「存」，传输是「发」。存，是文件长期放在云端，随时回来拿；发，是生成一个链接，对方在几天内下完，过期自动删。很多… · 12-10
@@ -19,16 +22,13 @@
 - **[GigaChat 4 × Ergo × Qwen4 对比：708B 免费托管、1.1T 代码巨兽、35B 端侧新王](https://www.aiworkhard.com/a/174)** [已核实 · 仅 1 家免费] — 2026 年 11 月 26 日到 12 月 4 日，九天里连发三个万亿级开源权重模型：Sber 的 GigaChat 4（708B）、Am… · 12-07
 - **[Editkin · 免费自动剪辑：连 Claude Code / Codex 说句话就剪好片，永久商用免卡](https://www.aiworkhard.com/a/173)** [已核实 · 免卡] — Editkin 是本地视频剪辑器（时间线可编辑）：装好后点“让 AI 帮我剪片”，连上你自己的 Claude Code 或 Codex，直接… · 12-07
 - **[「Northwest 领永久免费 .com」实测：真实是绑定付费服务的免费域名+WHOIS，永久免费.com不实](https://www.aiworkhard.com/a/172)** [已核实 · 揭示真实话术] — 核实一条流传的「在 Northwest 领永久免费 .com」说法：官网真实内容=免费 WHOIS 隐私 + 一套「FREE IDENTIT… · 12-10
-- **[创始人免费云/AI 额度盘点：免投资人档 Top 榜（$532K 里能真拿的）· 官网已核实](https://www.aiworkhard.com/a/171)** [已核实 · 免投资人档精选] — founderperks（founderperks.pages.dev）聚合的「创始人免费云/AI/开发额度」精选——从约 $532K 里挑… · 12-05
-- **[Free Pi · 免费 AI 编码 CLI：DeepSeek V4.1 Flash 限时免费无限（1.05M 上下文）· 免卡 GitHub 登录](https://www.aiworkhard.com/a/170)** [已核实 · 限时免费无限] — freepi.ai 的免费 AI 编码 CLI（free-pi）：终端里直连用 DeepSeek V4.1 Flash，限时「免费无限」带推… · 12-07
-- **[temp.tf · 免费临时邮箱（一次性收信）：Outlook/Gmail/edu 均免注册免密码 · 必达](https://www.aiworkhard.com/a/169)** [已核实 · 免注册] — temp.tf 免费临时邮箱（一次性收信）：不用注册、不用密码，进去挑一个域名（outlook / hotmail / gmail / ed… · 12-07
 
 ## 📂 目录
 | 分类 | 数量 |
 |---|--|
-| [免费 AI / API](#免费-ai-api) | 53 |
-| [免费工具](#免费工具) | 26 |
-| [免费服务器](#免费服务器) | 33 |
+| [免费 AI / API](#免费-ai-api) | 54 |
+| [免费工具](#免费工具) | 27 |
+| [免费服务器](#免费服务器) | 34 |
 | [免费 GPU / 算力](#免费-gpu-算力) | 5 |
 | [免费聊天 / 编程](#免费聊天-编程) | 10 |
 | [免费数据库](#免费数据库) | 10 |
@@ -40,6 +40,7 @@
 
 ## 免费 AI / API
 
+- **[DevEco Code · 华为终端 AI 编程免费送模型：DeepSeek V4.1 Flash + GLM-5.3，登录华为账号直接用](https://www.aiworkhard.com/a/180)** `已核实 · 免卡` — DevEco Code 是华为基于 OpenCode 做的终端 AI 编程 agent，面向鸿蒙开发，通用写代码也能用：读工程、改代码、跑构建。内置两个免费模型——DeepSeek… · 12-13
 - **[Meta Muse Ember 1.1 限时免费：100 万上下文，免费到 12 月 15 日，坑点先看清](https://www.aiworkhard.com/a/177)** `已核实 · 限时免费` — Meta 在 2026 年 12 月 8 日发布了 Muse 家族里最小、最便宜的模型 Muse Ember 1.1，并宣布限时免费：12 月 8 日到 12 月 15 日太平洋时… · 12-11
 - **[GigaChat 4 × Ergo × Qwen4 对比：708B 免费托管、1.1T 代码巨兽、35B 端侧新王](https://www.aiworkhard.com/a/174)** `已核实 · 仅 1 家免费` — 2026 年 11 月 26 日到 12 月 4 日，九天里连发三个万亿级开源权重模型：Sber 的 GigaChat 4（708B）、Amazon 的 Ergo（1.1T）、阿里… · 12-07
 - **[Free Pi · 免费 AI 编码 CLI：DeepSeek V4.1 Flash 限时免费无限（1.05M 上下文）· 免卡 GitHub 登录](https://www.aiworkhard.com/a/170)** `已核实 · 限时免费无限` — freepi.ai 的免费 AI 编码 CLI（free-pi）：终端里直连用 DeepSeek V4.1 Flash，限时「免费无限」带推理、工具调用、1.05M 上下文；npx… · 12-07
@@ -97,6 +98,7 @@
 
 ## 免费工具
 
+- **[NuboBot · 免费 AI 云电脑：免卡 Starter 档自备 Key 就能跑，地区限制先看清](https://www.aiworkhard.com/a/181)** `已核实 · 免卡` — Siteglade 的 NuboBot 给每个机器人配一台云端电脑，带浏览器和文件系统，你关机它也能继续跑定时任务、查资料、整理文件、写代码。它有个真正的免费档 Starter：U… · 12-13
 - **[Monid · AI agent 工具路由器：Reddit/TikTok/YouTube 每天 200 次免费，$1 额度免卡，4,500+ 工具一个 key](https://www.aiworkhard.com/a/178)** `已核实 · 免卡` — Monid 是 AI agent 的工具路由器：OpenRouter 路由模型，Monid 路由工具调用。一个 key、一个余额，调 4,500+ 个工具（112 家供应商，目录页… · 12-12
 - **[Editkin · 免费自动剪辑：连 Claude Code / Codex 说句话就剪好片，永久商用免卡](https://www.aiworkhard.com/a/173)** `已核实 · 免卡` — Editkin 是本地视频剪辑器（时间线可编辑）：装好后点“让 AI 帮我剪片”，连上你自己的 Claude Code 或 Codex，直接说想剪什么，AI 就通过本地 MCP 工… · 12-07
 - **[temp.tf · 免费临时邮箱（一次性收信）：Outlook/Gmail/edu 均免注册免密码 · 必达](https://www.aiworkhard.com/a/169)** `已核实 · 免注册` — temp.tf 免费临时邮箱（一次性收信）：不用注册、不用密码，进去挑一个域名（outlook / hotmail / gmail / edu）就生成一个临时收信地址；用它去注册、… · 12-07
@@ -127,6 +129,7 @@
 
 ## 免费服务器
 
+- **[Simafri · 免费 VPS 无到期日：0.5 核 512MB root 全给，代价是自有域名+排队+首页挂链接](https://www.aiworkhard.com/a/179)** `已核实 · 免卡` — Simafri 免费 VPS 是欧洲机房的一台 Linux 服务器：0.5 vCPU、512MB 内存 + 1GB swap、5GB NVMe，root + SSH + Docke… · 12-13
 - **[VPSFree (vpsfree.io) · 免费 VPS：192MB/3GB NVMe · 免卡免KYC 根SSH · 阿姆斯特丹/法兰克福 · 看广告续期](https://www.aiworkhard.com/a/168)** `已核实 · 免卡` — vpsfree.io 的免费 NAT VPS：192MB 内存 + 3GB NVMe、阿姆斯特丹/法兰克福，全免（邮箱注册、无需绑卡/实名），根 SSH、Ubuntu/Debian… · 12-07
 - **[switched.cloud · 免费 VPS 主机：根 SSH / 可搭节点 / Token 续期 · 巴黎 · 多人实测](https://www.aiworkhard.com/a/167)** `已核实 · 根SSH` — switched.cloud 免费 VPS（Zaleris 出品，与 plugged.host 同源）：开箱即根 SSH（Debian 13/Alpine），官方明说可装任意软件（… · 12-07
 - **[orkestr 免费主机：欧盟 6 区部署，0.25 核 + 512MB 内存 + 100GB 流量，支持 Docker，免绑卡](https://www.aiworkhard.com/a/165)** `已核实 · 免卡` — orkestr.eu 是罗马尼亚公司 WhiteCloud Project 做的欧盟托管平台，免费 Starter 档能部署网站和全栈应用：给 0.25 vCPU、512MB 内存… · 11-30
