@@ -6,29 +6,29 @@
 
 <p align="center">每天核实一条免费资源——免费 AI 模型 · 免费服务器 · 免费 API · 免费云算力 · 开源工具 · 低价优惠</p>
 
-![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-180+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-15-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
+![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-185+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-16-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
 
 > 每条资源都附 **免费额度 / 官方地址 / 操作步骤 / 坑点**，并带 `已核实` `免卡` `有风险` 状态标签，每日持续更新验证。
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **180** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **185** 条
 
 ## 🔥 最新精选
+- **[Gemini agent 免费推出：一个持续对话办事、晨间简报，首发四国不含中国](https://www.aiworkhard.com/a/186)** [已核实 · 首发四国] — 先说清地区：Google 2026-12-14 发布的新 Gemini agent 免费推出，但首发只有美国、加拿大、澳大利亚、韩国，中国不… · 12-16
+- **[OpenCode · DeepSeek V4.1 Flash 1214 限时免费：免账号免 Key、200K 上下文，只能客户端内用](https://www.aiworkhard.com/a/185)** [已核实 · 免账号] — OpenCode 是开源 AI 编程 agent（桌面/终端/手机都能用）。DeepSeek 官方 2026-12-14 把 V4.1 Fl… · 12-16
+- **[molab · 免费云 Notebook：默认 4 核 32GB、单次 12 小时，RTX Pro 6000 96GB GPU 需申请开通](https://www.aiworkhard.com/a/184)** [已核实 · 免费（GPU 需申请）] — molab 是 marimo 的免费云端 Python notebook，定位就是 Colab 替代品：打开 molab.new 就能写，默… · 12-16
+- **[Modal · 每月免费 $30 GPU/CPU 算力：Starter $0 月费，但需手机验证+绑卡，Model APIs 不抵扣](https://www.aiworkhard.com/a/183)** [已核实 · 需验证绑卡] — Modal 是无服务器算力平台：Python 函数加个装饰器就能在云端跑 CPU/GPU，按秒计费、闲置不收费。官网定价页明文：Starte… · 12-16
+- **[Daytona · 免费 $200 沙箱算力：免卡注册，1 核 1G 约跑 3,000 小时，免费额度不能跑 GPU](https://www.aiworkhard.com/a/182)** [已核实 · 免卡] — Daytona 是给 AI agent 跑代码的隔离沙箱：毫秒级拉起一台带独立内核、文件系统和网络栈的完整电脑，Python/TypeScr… · 12-15
 - **[NuboBot · 免费 AI 云电脑：免卡 Starter 档自备 Key 就能跑，地区限制先看清](https://www.aiworkhard.com/a/181)** [已核实 · 免卡] — Siteglade 的 NuboBot 给每个机器人配一台云端电脑，带浏览器和文件系统，你关机它也能继续跑定时任务、查资料、整理文件、写代码… · 12-13
 - **[DevEco Code · 华为终端 AI 编程免费送模型：DeepSeek V4.1 Flash + GLM-5.3，登录华为账号直接用](https://www.aiworkhard.com/a/180)** [已核实 · 免卡] — DevEco Code 是华为基于 OpenCode 做的终端 AI 编程 agent，面向鸿蒙开发，通用写代码也能用：读工程、改代码、跑构… · 12-13
 - **[Simafri · 免费 VPS 无到期日：0.5 核 512MB root 全给，代价是自有域名+排队+首页挂链接](https://www.aiworkhard.com/a/179)** [已核实 · 免卡] — Simafri 免费 VPS 是欧洲机房的一台 Linux 服务器：0.5 vCPU、512MB 内存 + 1GB swap、5GB NVM… · 12-13
 - **[Monid · AI agent 工具路由器：Reddit/TikTok/YouTube 每天 200 次免费，$1 额度免卡，4,500+ 工具一个 key](https://www.aiworkhard.com/a/178)** [已核实 · 免卡] — Monid 是 AI agent 的工具路由器：OpenRouter 路由模型，Monid 路由工具调用。一个 key、一个余额，调 4,5… · 12-12
 - **[Meta Muse Ember 1.1 限时免费：100 万上下文，免费到 12 月 15 日，坑点先看清](https://www.aiworkhard.com/a/177)** [已核实 · 限时免费] — Meta 在 2026 年 12 月 8 日发布了 Muse 家族里最小、最便宜的模型 Muse Ember 1.1，并宣布限时免费：12 … · 12-11
-- **[免费刚需系列 Vol.9｜免费网盘和大文件传输：2TB 存文件，单次 50GB 发给别人](https://www.aiworkhard.com/a/176)** [已核实 · 免卡] — 先说一句最容易搞混的：网盘是「存」，传输是「发」。存，是文件长期放在云端，随时回来拿；发，是生成一个链接，对方在几天内下完，过期自动删。很多… · 12-10
-- **[免费域名邮箱全套跑通：Cloudflare 收信 + 开源 cloud-mail + Resend 发信，每天免费发 100 封](https://www.aiworkhard.com/a/175)** [已核实 · 免费] — 只花一个域名的钱，就能有一套完整邮箱：Cloudflare Email Routing 负责收信（免费、不限量），开源 cloud-mail… · 12-08
-- **[GigaChat 4 × Ergo × Qwen4 对比：708B 免费托管、1.1T 代码巨兽、35B 端侧新王](https://www.aiworkhard.com/a/174)** [已核实 · 仅 1 家免费] — 2026 年 11 月 26 日到 12 月 4 日，九天里连发三个万亿级开源权重模型：Sber 的 GigaChat 4（708B）、Am… · 12-07
-- **[Editkin · 免费自动剪辑：连 Claude Code / Codex 说句话就剪好片，永久商用免卡](https://www.aiworkhard.com/a/173)** [已核实 · 免卡] — Editkin 是本地视频剪辑器（时间线可编辑）：装好后点“让 AI 帮我剪片”，连上你自己的 Claude Code 或 Codex，直接… · 12-07
-- **[「Northwest 领永久免费 .com」实测：真实是绑定付费服务的免费域名+WHOIS，永久免费.com不实](https://www.aiworkhard.com/a/172)** [已核实 · 揭示真实话术] — 核实一条流传的「在 Northwest 领永久免费 .com」说法：官网真实内容=免费 WHOIS 隐私 + 一套「FREE IDENTIT… · 12-10
 
 ## 📂 目录
 | 分类 | 数量 |
 |---|--|
-| [免费 AI / API](#免费-ai-api) | 54 |
+| [免费 AI / API](#免费-ai-api) | 56 |
 | [免费工具](#免费工具) | 27 |
-| [免费服务器](#免费服务器) | 34 |
+| [免费服务器](#免费服务器) | 37 |
 | [免费 GPU / 算力](#免费-gpu-算力) | 5 |
 | [免费聊天 / 编程](#免费聊天-编程) | 10 |
 | [免费数据库](#免费数据库) | 10 |
@@ -40,6 +40,8 @@
 
 ## 免费 AI / API
 
+- **[Gemini agent 免费推出：一个持续对话办事、晨间简报，首发四国不含中国](https://www.aiworkhard.com/a/186)** `已核实 · 首发四国` — 先说清地区：Google 2026-12-14 发布的新 Gemini agent 免费推出，但首发只有美国、加拿大、澳大利亚、韩国，中国不在名单里，国内账号现在还用不了这个 Ag… · 12-16
+- **[OpenCode · DeepSeek V4.1 Flash 1214 限时免费：免账号免 Key、200K 上下文，只能客户端内用](https://www.aiworkhard.com/a/185)** `已核实 · 免账号` — OpenCode 是开源 AI 编程 agent（桌面/终端/手机都能用）。DeepSeek 官方 2026-12-14 把 V4.1 Flash 更新到 1214 版，OpenC… · 12-16
 - **[DevEco Code · 华为终端 AI 编程免费送模型：DeepSeek V4.1 Flash + GLM-5.3，登录华为账号直接用](https://www.aiworkhard.com/a/180)** `已核实 · 免卡` — DevEco Code 是华为基于 OpenCode 做的终端 AI 编程 agent，面向鸿蒙开发，通用写代码也能用：读工程、改代码、跑构建。内置两个免费模型——DeepSeek… · 12-13
 - **[Meta Muse Ember 1.1 限时免费：100 万上下文，免费到 12 月 15 日，坑点先看清](https://www.aiworkhard.com/a/177)** `已核实 · 限时免费` — Meta 在 2026 年 12 月 8 日发布了 Muse 家族里最小、最便宜的模型 Muse Ember 1.1，并宣布限时免费：12 月 8 日到 12 月 15 日太平洋时… · 12-11
 - **[GigaChat 4 × Ergo × Qwen4 对比：708B 免费托管、1.1T 代码巨兽、35B 端侧新王](https://www.aiworkhard.com/a/174)** `已核实 · 仅 1 家免费` — 2026 年 11 月 26 日到 12 月 4 日，九天里连发三个万亿级开源权重模型：Sber 的 GigaChat 4（708B）、Amazon 的 Ergo（1.1T）、阿里… · 12-07
@@ -129,6 +131,9 @@
 
 ## 免费服务器
 
+- **[molab · 免费云 Notebook：默认 4 核 32GB、单次 12 小时，RTX Pro 6000 96GB GPU 需申请开通](https://www.aiworkhard.com/a/184)** `已核实 · 免费（GPU 需申请）` — molab 是 marimo 的免费云端 Python notebook，定位就是 Colab 替代品：打开 molab.new 就能写，默认每个 notebook 给 4 核 C… · 12-16
+- **[Modal · 每月免费 $30 GPU/CPU 算力：Starter $0 月费，但需手机验证+绑卡，Model APIs 不抵扣](https://www.aiworkhard.com/a/183)** `已核实 · 需验证绑卡` — Modal 是无服务器算力平台：Python 函数加个装饰器就能在云端跑 CPU/GPU，按秒计费、闲置不收费。官网定价页明文：Starter 档月费 $0，每月含 $30 免费算… · 12-16
+- **[Daytona · 免费 $200 沙箱算力：免卡注册，1 核 1G 约跑 3,000 小时，免费额度不能跑 GPU](https://www.aiworkhard.com/a/182)** `已核实 · 免卡` — Daytona 是给 AI agent 跑代码的隔离沙箱：毫秒级拉起一台带独立内核、文件系统和网络栈的完整电脑，Python/TypeScript 都能调。官网定价页明文：含 $2… · 12-15
 - **[Simafri · 免费 VPS 无到期日：0.5 核 512MB root 全给，代价是自有域名+排队+首页挂链接](https://www.aiworkhard.com/a/179)** `已核实 · 免卡` — Simafri 免费 VPS 是欧洲机房的一台 Linux 服务器：0.5 vCPU、512MB 内存 + 1GB swap、5GB NVMe，root + SSH + Docke… · 12-13
 - **[VPSFree (vpsfree.io) · 免费 VPS：192MB/3GB NVMe · 免卡免KYC 根SSH · 阿姆斯特丹/法兰克福 · 看广告续期](https://www.aiworkhard.com/a/168)** `已核实 · 免卡` — vpsfree.io 的免费 NAT VPS：192MB 内存 + 3GB NVMe、阿姆斯特丹/法兰克福，全免（邮箱注册、无需绑卡/实名），根 SSH、Ubuntu/Debian… · 12-07
 - **[switched.cloud · 免费 VPS 主机：根 SSH / 可搭节点 / Token 续期 · 巴黎 · 多人实测](https://www.aiworkhard.com/a/167)** `已核实 · 根SSH` — switched.cloud 免费 VPS（Zaleris 出品，与 plugged.host 同源）：开箱即根 SSH（Debian 13/Alpine），官方明说可装任意软件（… · 12-07
