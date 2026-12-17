@@ -6,12 +6,13 @@
 
 <p align="center">每天核实一条免费资源——免费 AI 模型 · 免费服务器 · 免费 API · 免费云算力 · 开源工具 · 低价优惠</p>
 
-![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-185+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-16-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
+![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-186+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-17-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
 
 > 每条资源都附 **免费额度 / 官方地址 / 操作步骤 / 坑点**，并带 `已核实` `免卡` `有风险` 状态标签，每日持续更新验证。
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **185** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **186** 条
 
 ## 🔥 最新精选
+- **[Yunamo 免费终身二级域名：每月16号优惠码抵1000 NL，19个后缀、loc.cc可托管Cloudflare](https://www.aiworkhard.com/a/187)** [已核实 · 今日窗口] — 先说清性质：Yunamo 给的是二级域名（子域名），不是你自己持有的顶级域名。它由 NodeLoc 社区运营，官网公开数据 2026-12-… · 12-16
 - **[Gemini agent 免费推出：一个持续对话办事、晨间简报，首发四国不含中国](https://www.aiworkhard.com/a/186)** [已核实 · 首发四国] — 先说清地区：Google 2026-12-14 发布的新 Gemini agent 免费推出，但首发只有美国、加拿大、澳大利亚、韩国，中国不… · 12-16
 - **[OpenCode · DeepSeek V4.1 Flash 1214 限时免费：免账号免 Key、200K 上下文，只能客户端内用](https://www.aiworkhard.com/a/185)** [已核实 · 免账号] — OpenCode 是开源 AI 编程 agent（桌面/终端/手机都能用）。DeepSeek 官方 2026-12-14 把 V4.1 Fl… · 12-16
 - **[molab · 免费云 Notebook：默认 4 核 32GB、单次 12 小时，RTX Pro 6000 96GB GPU 需申请开通](https://www.aiworkhard.com/a/184)** [已核实 · 免费（GPU 需申请）] — molab 是 marimo 的免费云端 Python notebook，定位就是 Colab 替代品：打开 molab.new 就能写，默… · 12-16
@@ -21,7 +22,6 @@
 - **[DevEco Code · 华为终端 AI 编程免费送模型：DeepSeek V4.1 Flash + GLM-5.3，登录华为账号直接用](https://www.aiworkhard.com/a/180)** [已核实 · 免卡] — DevEco Code 是华为基于 OpenCode 做的终端 AI 编程 agent，面向鸿蒙开发，通用写代码也能用：读工程、改代码、跑构… · 12-13
 - **[Simafri · 免费 VPS 无到期日：0.5 核 512MB root 全给，代价是自有域名+排队+首页挂链接](https://www.aiworkhard.com/a/179)** [已核实 · 免卡] — Simafri 免费 VPS 是欧洲机房的一台 Linux 服务器：0.5 vCPU、512MB 内存 + 1GB swap、5GB NVM… · 12-13
 - **[Monid · AI agent 工具路由器：Reddit/TikTok/YouTube 每天 200 次免费，$1 额度免卡，4,500+ 工具一个 key](https://www.aiworkhard.com/a/178)** [已核实 · 免卡] — Monid 是 AI agent 的工具路由器：OpenRouter 路由模型，Monid 路由工具调用。一个 key、一个余额，调 4,5… · 12-12
-- **[Meta Muse Ember 1.1 限时免费：100 万上下文，免费到 12 月 15 日，坑点先看清](https://www.aiworkhard.com/a/177)** [已核实 · 限时免费] — Meta 在 2026 年 12 月 8 日发布了 Muse 家族里最小、最便宜的模型 Muse Ember 1.1，并宣布限时免费：12 … · 12-11
 
 ## 📂 目录
 | 分类 | 数量 |
@@ -35,7 +35,7 @@
 | [免费存储 / CDN](#免费存储-cdn) | 7 |
 | [图片 / 视频生成](#图片-视频生成) | 8 |
 | [低价优惠](#低价优惠) | 15 |
-| [域名 / SSL / DNS](#域名-ssl-dns) | 7 |
+| [域名 / SSL / DNS](#域名-ssl-dns) | 8 |
 
 
 ## 免费 AI / API
@@ -251,6 +251,7 @@
 
 ## 域名 / SSL / DNS
 
+- **[Yunamo 免费终身二级域名：每月16号优惠码抵1000 NL，19个后缀、loc.cc可托管Cloudflare](https://www.aiworkhard.com/a/187)** `已核实 · 今日窗口` — 先说清性质：Yunamo 给的是二级域名（子域名），不是你自己持有的顶级域名。它由 NodeLoc 社区运营，官网公开数据 2026-12-16 显示 19 个后缀可选，如 loc… · 12-16
 - **[免费域名邮箱全套跑通：Cloudflare 收信 + 开源 cloud-mail + Resend 发信，每天免费发 100 封](https://www.aiworkhard.com/a/175)** `已核实 · 免费` — 只花一个域名的钱，就能有一套完整邮箱：Cloudflare Email Routing 负责收信（免费、不限量），开源 cloud-mail（MIT，GitHub 1.6 万星）跑… · 12-08
 - **[「Northwest 领永久免费 .com」实测：真实是绑定付费服务的免费域名+WHOIS，永久免费.com不实](https://www.aiworkhard.com/a/172)** `已核实 · 揭示真实话术` — 核实一条流传的「在 Northwest 领永久免费 .com」说法：官网真实内容=免费 WHOIS 隐私 + 一套「FREE IDENTITY SERVICES（免费域名/网站/电… · 12-10
 - **[EU.org · 免费二级域名](https://www.aiworkhard.com/a/83)** `已核实 · 免卡` — 老牌免费二级域名 yourname.eu.org，永久免费、无需续期，注册后人工审核，通过后自己配 DNS。 · 11-09
