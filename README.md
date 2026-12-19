@@ -6,12 +6,15 @@
 
 <p align="center">每天核实一条免费资源——免费 AI 模型 · 免费服务器 · 免费 API · 免费云算力 · 开源工具 · 低价优惠</p>
 
-![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-191+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-18-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
+![license](https://img.shields.io/badge/license-CC0--1.0-blue) ![count](https://img.shields.io/badge/收录-194+-blueviolet) ![updated](https://img.shields.io/badge/更新-2026-12-19-brightgreen) ![website](https://img.shields.io/badge/网站-www.aiworkhard.com-0B8CAD)
 
 > 每条资源都附 **免费额度 / 官方地址 / 操作步骤 / 坑点**，并带 `已核实` `免卡` `有风险` 状态标签，每日持续更新验证。
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **191** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 收录合计 **194** 条
 
 ## 🔥 最新精选
+- **[Anthropic 免费开源 11 个知识工作插件：Claude Cowork/Code 一键装，Apache-2.0](https://www.aiworkhard.com/a/195)** [已核实 · Apache-2.0 开源] — Anthropic 把自家用的知识工作插件开源了：knowledge-work-plugins 仓库（38.4k stars、Apache-… · 12-19
+- **[TimesFM 3.0 免费开源预测模型：Google 零样本多变量时序预测，权重仅限非商用](https://www.aiworkhard.com/a/194)** [已核实 · 开源非商用权重] — TimesFM 是 Google Research 的时序预测基础模型（给一串历史数字、直接预测未来走势，不用为每个任务单独训练），仓库 3… · 12-19
+- **[ZSky AI 免费无限生图生视频：免卡、商用可，免费档 720p 图 + 5 秒 HD 视频带水印](https://www.aiworkhard.com/a/193)** [已核实 · 永久免费免卡] — ZSky AI 定价页明文 Free forever $0、无需绑卡，图片和视频生成不限次（Unlimited image + video … · 12-19
 - **[E2B 免费 $100 沙箱算力：Hobby 档免月费，10 并发、单次 1 小时，给 AI agent 跑代码](https://www.aiworkhard.com/a/192)** [已核实 · $100额度] — E2B 是给 AI agent 用的隔离沙箱云：agent 要跑代码、装包、处理文件时，开一台一次性 Linux 机器用完即弃。定价页明文 … · 12-18
 - **[Malibu 免费 API：每天 100 万 Token 免卡，GitHub 登录领，免费走社区 Mac 池](https://www.aiworkhard.com/a/191)** [已核实 · 每天1M免卡] — Malibu 是 OpenAI/Anthropic 双兼容的模型路由器，官方文档明文：GitHub 登录或 instant email ke… · 12-18
 - **[ScaleDown 免费 API：12 月五模型免费，另有 5000 万 Token 起始额度免卡](https://www.aiworkhard.com/a/190)** [已核实 · 12月免费免卡] — ScaleDown 不是通用聊天大模型，而是五个单任务模型：Classify（分类）、Extract（抽取）、Toolcall（选工具）、S… · 12-18
@@ -19,27 +22,25 @@
 - **[Vaaya 免费 API：每天 20 万 Token 免卡，DeepSeek V4 Flash + GPT-OSS 120B，但中国大陆不可用](https://www.aiworkhard.com/a/188)** [已核实 · 免卡（大陆不可用）] — Vaaya 是面向 AI agent 的钱包/工具平台，免费档给一把 OpenAI 兼容 API Key：每天 200,000 Token、… · 12-17
 - **[Yunamo 免费终身二级域名：每月16号优惠码抵1000 NL，19个后缀、loc.cc可托管Cloudflare](https://www.aiworkhard.com/a/187)** [已核实 · 今日窗口] — 先说清性质：Yunamo 给的是二级域名（子域名），不是你自己持有的顶级域名。它由 NodeLoc 社区运营，官网公开数据 2026-12-… · 12-16
 - **[Gemini agent 免费推出：一个持续对话办事、晨间简报，首发四国不含中国](https://www.aiworkhard.com/a/186)** [已核实 · 首发四国] — 先说清地区：Google 2026-12-14 发布的新 Gemini agent 免费推出，但首发只有美国、加拿大、澳大利亚、韩国，中国不… · 12-16
-- **[OpenCode · DeepSeek V4.1 Flash 1214 限时免费：免账号免 Key、200K 上下文，只能客户端内用](https://www.aiworkhard.com/a/185)** [已核实 · 免账号] — OpenCode 是开源 AI 编程 agent（桌面/终端/手机都能用）。DeepSeek 官方 2026-12-14 把 V4.1 Fl… · 12-16
-- **[molab · 免费云 Notebook：默认 4 核 32GB、单次 12 小时，RTX Pro 6000 96GB GPU 需申请开通](https://www.aiworkhard.com/a/184)** [已核实 · 免费（GPU 需申请）] — molab 是 marimo 的免费云端 Python notebook，定位就是 Colab 替代品：打开 molab.new 就能写，默… · 12-16
-- **[Modal · 每月免费 $30 GPU/CPU 算力：Starter $0 月费，但需手机验证+绑卡，Model APIs 不抵扣](https://www.aiworkhard.com/a/183)** [已核实 · 需验证绑卡] — Modal 是无服务器算力平台：Python 函数加个装饰器就能在云端跑 CPU/GPU，按秒计费、闲置不收费。官网定价页明文：Starte… · 12-16
 
 ## 📂 目录
 | 分类 | 数量 |
 |---|--|
-| [免费 AI / API](#免费-ai-api) | 59 |
-| [免费工具](#免费工具) | 27 |
+| [免费 AI / API](#免费-ai-api) | 60 |
+| [免费工具](#免费工具) | 28 |
 | [免费服务器](#免费服务器) | 39 |
 | [免费 GPU / 算力](#免费-gpu-算力) | 5 |
 | [免费聊天 / 编程](#免费聊天-编程) | 10 |
 | [免费数据库](#免费数据库) | 10 |
 | [免费存储 / CDN](#免费存储-cdn) | 7 |
-| [图片 / 视频生成](#图片-视频生成) | 8 |
+| [图片 / 视频生成](#图片-视频生成) | 9 |
 | [低价优惠](#低价优惠) | 15 |
 | [域名 / SSL / DNS](#域名-ssl-dns) | 8 |
 
 
 ## 免费 AI / API
 
+- **[TimesFM 3.0 免费开源预测模型：Google 零样本多变量时序预测，权重仅限非商用](https://www.aiworkhard.com/a/194)** `已核实 · 开源非商用权重` — TimesFM 是 Google Research 的时序预测基础模型（给一串历史数字、直接预测未来走势，不用为每个任务单独训练），仓库 36.5k stars。最新 3.0 新增… · 12-19
 - **[Malibu 免费 API：每天 100 万 Token 免卡，GitHub 登录领，免费走社区 Mac 池](https://www.aiworkhard.com/a/191)** `已核实 · 每天1M免卡` — Malibu 是 OpenAI/Anthropic 双兼容的模型路由器，官方文档明文：GitHub 登录或 instant email key 账号，每天 1,000,000 免费… · 12-18
 - **[ScaleDown 免费 API：12 月五模型免费，另有 5000 万 Token 起始额度免卡](https://www.aiworkhard.com/a/190)** `已核实 · 12月免费免卡` — ScaleDown 不是通用聊天大模型，而是五个单任务模型：Classify（分类）、Extract（抽取）、Toolcall（选工具）、Summarize（摘要）、Compres… · 12-18
 - **[Vaaya 免费 API：每天 20 万 Token 免卡，DeepSeek V4 Flash + GPT-OSS 120B，但中国大陆不可用](https://www.aiworkhard.com/a/188)** `已核实 · 免卡（大陆不可用）` — Vaaya 是面向 AI agent 的钱包/工具平台，免费档给一把 OpenAI 兼容 API Key：每天 200,000 Token、30 次请求/分钟，四个开源模型共用额度… · 12-17
@@ -103,6 +104,7 @@
 
 ## 免费工具
 
+- **[Anthropic 免费开源 11 个知识工作插件：Claude Cowork/Code 一键装，Apache-2.0](https://www.aiworkhard.com/a/195)** `已核实 · Apache-2.0 开源` — Anthropic 把自家用的知识工作插件开源了：knowledge-work-plugins 仓库（38.4k stars、Apache-2.0），README 列 11 个插件… · 12-19
 - **[NuboBot · 免费 AI 云电脑：免卡 Starter 档自备 Key 就能跑，地区限制先看清](https://www.aiworkhard.com/a/181)** `已核实 · 免卡` — Siteglade 的 NuboBot 给每个机器人配一台云端电脑，带浏览器和文件系统，你关机它也能继续跑定时任务、查资料、整理文件、写代码。它有个真正的免费档 Starter：U… · 12-13
 - **[Monid · AI agent 工具路由器：Reddit/TikTok/YouTube 每天 200 次免费，$1 额度免卡，4,500+ 工具一个 key](https://www.aiworkhard.com/a/178)** `已核实 · 免卡` — Monid 是 AI agent 的工具路由器：OpenRouter 路由模型，Monid 路由工具调用。一个 key、一个余额，调 4,500+ 个工具（112 家供应商，目录页… · 12-12
 - **[Editkin · 免费自动剪辑：连 Claude Code / Codex 说句话就剪好片，永久商用免卡](https://www.aiworkhard.com/a/173)** `已核实 · 免卡` — Editkin 是本地视频剪辑器（时间线可编辑）：装好后点“让 AI 帮我剪片”，连上你自己的 Claude Code 或 Codex，直接说想剪什么，AI 就通过本地 MCP 工… · 12-07
@@ -225,6 +227,7 @@
 
 ## 图片 / 视频生成
 
+- **[ZSky AI 免费无限生图生视频：免卡、商用可，免费档 720p 图 + 5 秒 HD 视频带水印](https://www.aiworkhard.com/a/193)** `已核实 · 永久免费免卡` — ZSky AI 定价页明文 Free forever $0、无需绑卡，图片和视频生成不限次（Unlimited image + video generation），不是试用、没有积… · 12-19
 - **[Wan 2.2 · 开源视频模型（自托管）](https://www.aiworkhard.com/a/91)** `已核实 · 免卡` — 阿里 Wan 2.2 开源视频模型（Apache 2.0），权重免费下载，在自己 GPU 或 Colab/Kaggle 上跑 ComfyUI 生成。 · 11-09
 - **[Dreamina 即梦 · 每天免费积分](https://www.aiworkhard.com/a/90)** `已核实 · 免卡` — 字节的即梦 AI（海外版 Dreamina）：每天发免费积分做图/视频，积分按地区不同、每天重置。 · 11-09
 - **[Luma Dream Machine · 每月约 30 次](https://www.aiworkhard.com/a/89)** `已核实 · 免卡` — Luma 的视频生成 Dream Machine 有免费档：每月约 30 次生成，720p 草稿视频试效果。 · 11-09
